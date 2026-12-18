@@ -1,0 +1,16 @@
+node_modules
+.venv
+dist
+__pycache__
+model/
+*.sqlite*
+
+.ruff_cache/
+
+.pages-cache/
+dist-pages/
+
+rl4ed-pages.zip
+
+/tests/
+/test_*.py

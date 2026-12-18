@@ -1,0 +1,652 @@
+{
+  "liu1960": {
+    "venue_source": "https://dspace.mit.edu/handle/1721.1/11830",
+    "notes": "Thesis record verified. No abstract in the MIT metadata and no readable abstract retrieved from the scan.",
+    "source": "https://dspace.mit.edu/handle/1721.1/11830",
+    "evidence": "MIT lists a date issued, publisher and M.S. thesis designation."
+  },
+  "smallwood1962-article": {
+    "venue_source": "https://bitsavers.trailing-edge.com/magazines/Computers_And_Automation/196202.pdf",
+    "notes": "Magazine article begins without a separate abstract.",
+    "source": "https://bitsavers.trailing-edge.com/magazines/Computers_And_Automation/196202.pdf",
+    "evidence": "February 1962 issue, contents entry for Smallwood on page 6."
+  },
+  "groen1966": {
+    "venue_source": "https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/imsss_92.pdf",
+    "abstract_source": "https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/imsss_92.pdf",
+    "abstract_sha256": "bc5de1796f175815588ee76ed9a047074aa68a8e079892b766cd7942a6879cfa",
+    "source": "https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/imsss_92.pdf",
+    "evidence": "Stanford University, Institute for Mathematical Studies in the Social Sciences, Technical Report 92"
+  },
+  "pask1966": {
+    "venue_source": "https://www.kybernetika.cz/content/1966/4/287/paper.pdf",
+    "abstract_source": "https://www.kybernetika.cz/content/1966/4/287/paper.pdf",
+    "abstract_sha256": "4424a5ada6025579559f228ad80464e13f268a2728b9c3149870d1142d63ba48",
+    "notes": "Opening summary before the first numbered section.",
+    "source": "https://www.kybernetika.cz/content/1966/4/287/paper.pdf",
+    "evidence": "Kybernetika"
+  },
+  "dear1967": {
+    "venue_source": "https://api.crossref.org/works/10.1002/bs.3830120102",
+    "abstract_source": "https://api.openalex.org/works/https://doi.org/10.1002/bs.3830120102",
+    "abstract_sha256": "53671458e0fbbedb5ace3995638d86e15e5a8b3fc695442bc1e784ab4d7e276e",
+    "source": "https://api.crossref.org/works/10.1002/bs.3830120102",
+    "evidence": "Crossref publication record, journal. Pages 1-13."
+  },
+  "smallwood1968": {
+    "abstract_source": "https://api.ies.ed.gov/eric/?search=id%3AED027754&format=json",
+    "abstract_sha256": "8f32f57f919e7ee0e5ec1b91b781a3c90fb82f57ebfc5dead53f47e450b8977e",
+    "notes": "ERIC catalog abstract. No publication venue confirmed for this report. The cover identifies an affiliation.",
+    "source": "https://files.eric.ed.gov/fulltext/ED027754.pdf",
+    "additional_source": "https://api.ies.ed.gov/eric/?search=id%3AED027754&format=json",
+    "evidence": "ERIC lists the text and year but no publication type or issuing venue. Both fields left unspecified."
+  },
+  "laubsch1969": {
+    "venue_source": "https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/imsss_151.pdf",
+    "notes": "Report starts with Chapter 1. No separate abstract identified.",
+    "source": "https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/imsss_151.pdf",
+    "evidence": "Stanford University, Institute for Mathematical Studies in the Social Sciences, Technical Report 151"
+  },
+  "atkinson1972-ingredients-tr": {
+    "venue_source": "https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/imsss_187.pdf",
+    "abstract_source": "https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/imsss_187.pdf",
+    "abstract_sha256": "d7f8a5824c1acb41a5917a7db64684f455ccb7d58f23dda88d5ffacc29ce47dd",
+    "notes": "Original report abstract, scan page 2.",
+    "source": "https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/imsss_187.pdf",
+    "evidence": "Stanford University, Institute for Mathematical Studies in the Social Sciences, Technical Report 187"
+  },
+  "atkinson1972-vocabulary": {
+    "venue_source": "https://api.crossref.org/works/10.1037/h0033475",
+    "abstract_source": "https://api.openalex.org/works/https://doi.org/10.1037/h0033475",
+    "abstract_sha256": "e2587f396884f94f110262eccd4f703fcb9f47555e1d51a27ac458f8cdee3608",
+    "source": "https://api.crossref.org/works/10.1037/h0033475",
+    "evidence": "Crossref publication record, journal. Pages 124-129."
+  },
+  "kimball1973": {
+    "venue_source": "https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/imsss_206.pdf",
+    "abstract_source": "https://api.ies.ed.gov/eric/?search=id%3AED079980&format=json",
+    "abstract_sha256": "daff5afb83553b37034694050307c5fa9a15b494c6de2d3b2f1e633da2e45f20",
+    "notes": "ERIC catalog abstract for ED079980.",
+    "source": "https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/imsss_206.pdf",
+    "evidence": "Stanford University, Institute for Mathematical Studies in the Social Sciences, Technical Report 206"
+  },
+  "smallwoodsondik1973": {
+    "venue_source": "https://api.crossref.org/works/10.1287/opre.21.5.1071",
+    "abstract_source": "https://api.crossref.org/works/10.1287/opre.21.5.1071",
+    "abstract_sha256": "d93f29ff1ae78682f92e9b99f94452269dba90f21a3be9e7ab13d9cd4451a9dc",
+    "source": "https://api.crossref.org/works/10.1287/opre.21.5.1071",
+    "evidence": "Crossref publication record, journal. Pages 1071-1088."
+  },
+  "wollmer1973": {
+    "venue_source": "https://files.eric.ed.gov/fulltext/ED088497.pdf",
+    "abstract_source": "https://files.eric.ed.gov/fulltext/ED088497.pdf",
+    "abstract_sha256": "8a75d918c4290ed390e5941c4b6e2a159a420c06f17e92ab33c7e5e9cd89d989",
+    "notes": "Original report abstract, scan page 8.",
+    "source": "https://files.eric.ed.gov/fulltext/ED088497.pdf",
+    "evidence": "USC Behavioral Technology Laboratories, Technical Report 72."
+  },
+  "stinaff1973": {
+    "venue_source": "https://files.eric.ed.gov/fulltext/ED082486.pdf",
+    "abstract_source": "https://files.eric.ed.gov/fulltext/ED082486.pdf",
+    "abstract_sha256": "4a5d84d919c4ee96698174281f93f4d75f1db765a0d41fd74c1f2fed6e3cbef9",
+    "notes": "Original report abstract, scan page 3.",
+    "source": "https://files.eric.ed.gov/fulltext/ED082486.pdf",
+    "evidence": "Clemson University final research report, May 1973."
+  },
+  "chant1973": {
+    "venue_source": "https://api.crossref.org/works/10.1016/0022-2496(73)90002-3",
+    "abstract_source": "https://www.sciencedirect.com/author/24559968300/richard-c-atkinson | https://rca.ucsd.edu/selected_papers/Optimal%20Allocation%20of%20Instructional%20Effort%20to%20Interrelated%20Learning%20Strands_Journal%20of%20Mathematical%20Psychology_1973.pdf",
+    "abstract_sha256": "0ed9741036780f41de64d777ccc9e84ad3de384db337f9dd4b91fc5d5e3b49bb",
+    "notes": "Publisher abstract cross-checked against the original journal paper.",
+    "source": "https://api.crossref.org/works/10.1016/0022-2496(73)90002-3",
+    "evidence": "Crossref publication record, journal. Pages 1-25."
+  },
+  "atkinson1974": {
+    "venue_source": "https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/imsss_240.pdf",
+    "abstract_source": "https://api.ies.ed.gov/eric/?search=id%3AED100364&format=json",
+    "abstract_sha256": "91b38fff1d752f5e4fb425cf6f5d87581a9885e276fa881c53a6f2ee5b2645f6",
+    "notes": "ERIC catalog abstract for ED100364.",
+    "source": "https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/imsss_240.pdf",
+    "evidence": "Stanford University, Institute for Mathematical Studies in the Social Sciences, Technical Report 240"
+  },
+  "wollmer1975": {
+    "venue_source": "https://files.eric.ed.gov/fulltext/ED115275.pdf",
+    "abstract_source": "https://files.eric.ed.gov/fulltext/ED115275.pdf",
+    "abstract_sha256": "f2425e302a4bc615ae81ea61ae7366bbfc1b531d02accd43f0c46874c6258d1b",
+    "notes": "Original report abstract, scan page 7.",
+    "source": "https://files.eric.ed.gov/fulltext/ED115275.pdf",
+    "evidence": "USC Behavioral Technology Laboratories, Technical Report 76."
+  },
+  "wollmer1976-infinite": {
+    "venue_source": "https://files.eric.ed.gov/fulltext/ED124161.pdf",
+    "abstract_source": "https://files.eric.ed.gov/fulltext/ED124161.pdf",
+    "abstract_sha256": "bdab5f16f31c4777d3f597ec4fd019cfe9e1a0f878a31e466f129ae6e0d79715",
+    "notes": "Original report abstract, scan page 5.",
+    "source": "https://files.eric.ed.gov/fulltext/ED124161.pdf",
+    "evidence": "University of Southern California, Department of Psychology, Technical Report 77"
+  },
+  "towne1978": {
+    "venue_source": "https://files.eric.ed.gov/fulltext/ED168572.pdf",
+    "abstract_source": "https://files.eric.ed.gov/fulltext/ED168572.pdf",
+    "abstract_sha256": "766a094af97f7746998ff0a1cddfbd3182616db0768b6ac4fa1b36f53413dfd5",
+    "notes": "Original report abstract, scan page 5.",
+    "source": "https://files.eric.ed.gov/fulltext/ED168572.pdf",
+    "additional_source": "https://eric.ed.gov/?id=ED168572",
+    "evidence": "USC Behavioral Technology Laboratories final report, November 1978."
+  },
+  "horwood1993": {
+    "venue_source": "https://api.crossref.org/works/10.1080/0968776930010108",
+    "abstract_source": "https://api.openalex.org/works/https://doi.org/10.1080/0968776930010108",
+    "abstract_sha256": "6fcdf38bdbcf204ee30838f5487c877412dbc3a70b88aa86fe6c474256941d52",
+    "source": "https://api.crossref.org/works/10.1080/0968776930010108",
+    "evidence": "Crossref publication record, journal. Pages 65-71."
+  },
+  "beck1998": {
+    "venue_source": "https://cdn.aaai.org/AAAI/1998/AAAI98-181.pdf",
+    "notes": "One-page proposal. No separate abstract identified.",
+    "source": "https://cdn.aaai.org/AAAI/1998/AAAI98-181.pdf",
+    "evidence": "AAAI 1998"
+  },
+  "beck2000": {
+    "venue_source": "https://cdn.aaai.org/AAAI/2000/AAAI00-084.pdf",
+    "abstract_source": "https://cdn.aaai.org/AAAI/2000/AAAI00-084.pdf",
+    "abstract_sha256": "3ec480d1774263c7db7a779f5b52e8a2acb532a34c8f10d3c996950f7b450759",
+    "source": "https://cdn.aaai.org/AAAI/2000/AAAI00-084.pdf",
+    "evidence": "AAAI 2000"
+  },
+  "iglesias2003": {
+    "venue_source": "https://api.crossref.org/works/10.15388/infedu.2003.17",
+    "abstract_source": "https://api.openalex.org/works/https://doi.org/10.15388/infedu.2003.17",
+    "abstract_sha256": "4550261dfafba09b19518ce0a9c89473f4697b68eacb73f1457217f6c52138bc",
+    "source": "https://api.crossref.org/works/10.15388/infedu.2003.17",
+    "evidence": "Crossref publication record, journal. Pages 223-240."
+  },
+  "tetreault2006": {
+    "venue_source": "https://aclanthology.org/E06-1037/",
+    "abstract_source": "https://aclanthology.org/E06-1037.pdf",
+    "abstract_sha256": "53b0a0308ad02784c104138294fc15118f3ffc140c6a239aae84ccebabe2ef38",
+    "source": "https://aclanthology.org/E06-1037/",
+    "evidence": "11th Conference of the European Chapter of the Association for Computational Linguistics (EACL 2006)"
+  },
+  "sarma2007": {
+    "venue_source": "https://api.crossref.org/works/10.1007/978-0-387-73697-6_5",
+    "abstract_source": "https://link.springer.com/chapter/10.1007/978-0-387-73697-6_5",
+    "abstract_sha256": "c580f69cf53385ed4c9e95d4fb72aea053df72524dfd5d9484e145d620e96a9c",
+    "source": "https://dl.ifip.org/db/conf/ifip9-3/hoit2007/SarmaR07.pdf",
+    "additional_source": "https://opendl.ifip-tc6.org/db/conf/ifip9-3/hoit2007/index.html",
+    "evidence": "HOIT 2007 proceedings, pages 65–78. Indexed as a chapter in the proceedings volume."
+  },
+  "pavlik2008": {
+    "venue_source": "https://api.crossref.org/works/10.1037/1076-898X.14.2.101",
+    "abstract_source": "https://api.openalex.org/works/https://doi.org/10.1037/1076-898X.14.2.101",
+    "abstract_sha256": "4f44603b73dd221714052e2d156cc50595888b65aec123535b06085965a7391b",
+    "source": "https://api.crossref.org/works/10.1037/1076-898X.14.2.101",
+    "evidence": "Crossref publication record, journal. Pages 101-117."
+  },
+  "iglesias2009a": {
+    "venue_source": "https://api.crossref.org/works/10.1007/s10489-008-0115-1",
+    "abstract_source": "https://link.springer.com/article/10.1007/s10489-008-0115-1",
+    "abstract_sha256": "04acd3f214b13d3d65e7cdf607e6f54771a4801b4b366ff1438bd3b8b9760a01",
+    "source": "https://api.crossref.org/works/10.1007/s10489-008-0115-1",
+    "evidence": "Crossref publication record, journal. Pages 89-106."
+  },
+  "brunskill2010-multiuser": {
+    "venue_source": "https://cs.stanford.edu/people/ebrun/publications.html",
+    "abstract_source": "https://www.cs.cmu.edu/~ebrun/ictd_brunskill2010.pdf",
+    "abstract_sha256": "f9a66c342744a1fe32b5faf118ba47ec65e52438505bdd8c3ebf2baa90c1f625",
+    "source": "https://cs.stanford.edu/people/ebrun/publications.html",
+    "additional_source": "https://www.cs.cmu.edu/~ebrun/ictd_brunskill2010.pdf",
+    "evidence": "Author publication list associates the paper with ICTD 2010."
+  },
+  "folsom2010": {
+    "venue_source": "https://cdn.aaai.org/ocs/2290/2290-9576-1-PB.pdf",
+    "abstract_source": "https://cdn.aaai.org/ocs/2290/2290-9576-1-PB.pdf",
+    "abstract_sha256": "fa144f10bd7959290ae069df09867012c7ddaa50aee2d8254a761ae1b2bd235d",
+    "source": "https://cdn.aaai.org/ocs/2290/2290-9576-1-PB.pdf",
+    "evidence": "Paper in the AAAI Fall Symposium series FS-10-07."
+  },
+  "barnes2010": {
+    "venue_source": "https://www.j-ets.net/collection/published-issues/13_1",
+    "abstract_source": "https://openalex.org/W2116311359",
+    "abstract_sha256": "e75e5ec93fdd0292a65df7af5f2b421a1f0e2ad56e82ebe368fe9a6051afe586",
+    "notes": "OpenAlex abstract matched by title, authors, publication year and journal.",
+    "source": "https://www.j-ets.net/collection/published-issues/13_1",
+    "evidence": "Educational Technology & Society"
+  },
+  "malpani2011": {
+    "venue_source": "https://openalex.org/W2403708444",
+    "abstract_source": "https://cse.iitm.ac.in/~ravi/papers/Ankit_FLAIRS_11.pdf",
+    "abstract_sha256": "010c5a26a9f6eaf2ec7dc193169b0d2ded47197c119c1afd5bd696a3ceef486c",
+    "source": "https://www.cse.iitm.ac.in/~ravi/papers/Ankit_FLAIRS_11.pdf",
+    "additional_source": "https://openalex.org/W2403708444",
+    "evidence": "International Florida Artificial Intelligence Research Society Conference (FLAIRS 2011)"
+  },
+  "rafferty2011": {
+    "venue_source": "https://api.crossref.org/works/10.1007/978-3-642-21869-9_37",
+    "abstract_source": "https://link.springer.com/chapter/10.1007/978-3-642-21869-9_37",
+    "abstract_sha256": "2d81ed018b87978ebd43d6aadeb1311573218e4f79ab147e8430d09853a5990c",
+    "source": "https://api.crossref.org/works/10.1007/978-3-642-21869-9_37",
+    "evidence": "Crossref publication record, conference proceedings. Pages 280-287."
+  },
+  "green2011": {
+    "venue_source": "https://api.crossref.org/works/10.1609/aaai.v25i2.18855",
+    "abstract_source": "https://api.crossref.org/works/10.1609/aaai.v25i2.18855",
+    "abstract_sha256": "162018c7965fa3c9f44bef650e250b415067c99651cd4459f518d1c73d7d2afc",
+    "source": "https://api.crossref.org/works/10.1609/aaai.v25i2.18855",
+    "evidence": "Crossref publication record, conference proceedings. Pages 1648-1654."
+  },
+  "stamper2011-trial": {
+    "venue_source": "https://api.crossref.org/works/10.1007/978-3-642-21869-9_45",
+    "abstract_source": "https://link.springer.com/chapter/10.1007/978-3-642-21869-9_45",
+    "abstract_sha256": "50850bc2ce75604ae2453cf5c3a3715759196ab649c035c6d5b67f41406c3762",
+    "source": "https://api.crossref.org/works/10.1007/978-3-642-21869-9_45",
+    "evidence": "Crossref publication record, conference proceedings. Pages 345-352."
+  },
+  "chi2011": {
+    "venue_source": "https://api.crossref.org/works/10.1007/s11257-010-9093-1",
+    "abstract_source": "https://link.springer.com/article/10.1007/s11257-010-9093-1",
+    "abstract_sha256": "72e00fddaa6905b996b1ec9211c1725acfe118707aa5572a906f274186b04343",
+    "source": "https://api.crossref.org/works/10.1007/s11257-010-9093-1",
+    "evidence": "Crossref publication record, journal. Pages 137-180."
+  },
+  "pietquin2011": {
+    "venue_source": "https://api.crossref.org/works/10.21437/SLaTE.2011-29",
+    "abstract_source": "https://api.openalex.org/works/https://doi.org/10.21437/SLaTE.2011-29",
+    "abstract_sha256": "56c0aea1bc6dc003861f7589ff4da17cda475304f95c9b50660ccb3a306e22aa",
+    "source": "https://www.isca-archive.org/slate_2011/",
+    "evidence": "SLaTE 2011 workshop paper in the ISCA archive, DOI registered."
+  },
+  "stamper2013": {
+    "venue_source": "https://api.crossref.org/works/10.3233/JAI-130029",
+    "abstract_source": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.3233/JAI-130029?fields=title,abstract,venue,year,openAccessPdf",
+    "abstract_sha256": "3ed065713c68764872f8fbc76a076672f4c33d39a5d8874aaa2ab442bc929424",
+    "notes": "Journal version identified by DOI, distinct from the 2011 conference paper.",
+    "source": "https://api.crossref.org/works/10.3233/JAI-130029",
+    "evidence": "Crossref publication record, journal. Pages 3-17."
+  },
+  "lindsey2013": {
+    "venue_source": "https://proceedings.neurips.cc/paper_files/paper/2013/hash/995665640dc319973d3173a74a03860c-Abstract.html",
+    "abstract_source": "https://proceedings.neurips.cc/paper_files/paper/2013/hash/995665640dc319973d3173a74a03860c-Abstract.html",
+    "abstract_sha256": "bfd77a1ac61f52f04d54905548eeb58f6362a81a1f4442ff4b928938a2919d7d",
+    "source": "https://proceedings.neurips.cc/paper_files/paper/2013/hash/995665640dc319973d3173a74a03860c-Abstract.html",
+    "evidence": "Advances in Neural Information Processing Systems 26 (NeurIPS 2013)"
+  },
+  "lindsey2014": {
+    "venue_source": "https://api.crossref.org/works/10.1177/0956797613504302",
+    "abstract_source": "https://api.crossref.org/works/10.1177/0956797613504302",
+    "abstract_sha256": "f4d484c54dce3def959bffcc9eb7bf3b48b675ca012a0bec5dc46f1024abb0ed",
+    "source": "https://api.crossref.org/works/10.1177/0956797613504302",
+    "evidence": "Crossref publication record, journal. Pages 639-647."
+  },
+  "mandel2014": {
+    "venue_source": "https://grail.cs.washington.edu/wp-content/uploads/2015/08/mandel2014ope.pdf",
+    "abstract_source": "https://grail.cs.washington.edu/wp-content/uploads/2015/08/mandel2014ope.pdf",
+    "abstract_sha256": "454635f2a1761171fb9b7d55da95f5e53183d30fbf739afa67b23fe806912d76",
+    "source": "https://grail.cs.washington.edu/wp-content/uploads/2015/08/mandel2014ope.pdf",
+    "evidence": "13th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2014)"
+  },
+  "liu2014-experiment": {
+    "venue_source": "https://api.crossref.org/works/10.1145/2556288.2557392",
+    "abstract_source": "https://api.openalex.org/works/https://doi.org/10.1145/2556288.2557392",
+    "abstract_sha256": "f3f2e38639a1519c11f4feb653dc5d43a32024998e431091849f7a18cb8f8955",
+    "source": "https://api.crossref.org/works/10.1145/2556288.2557392",
+    "evidence": "Crossref publication record, conference proceedings. Pages 3349-3358."
+  },
+  "liu2014-trading": {
+    "venue_source": "https://educationaldatamining.org/EDM2014/proceedings/EDM2014Proceedings.pdf#page=179",
+    "abstract_source": "https://cs.stanford.edu/people/ebrun/pdfs/liu2014trading.pdf",
+    "abstract_sha256": "7c75e9cc3e2521272dfc04927928d67d495703ade053cb3bb4f1d3dc1e54396c",
+    "source": "https://educationaldatamining.org/EDM2014/proceedings/EDM2014Proceedings.pdf#page=179",
+    "evidence": "7th International Conference on Educational Data Mining (EDM 2014)"
+  },
+  "clement2015": {
+    "venue_source": "https://zenodo.org/api/records/3554667",
+    "abstract_source": "https://zenodo.org/api/records/3554667",
+    "abstract_sha256": "810743de86db3d9314f341ab865a0b7687d5eebefa22fd9cf07fc68e17d9bba2",
+    "source": "https://zenodo.org/records/3554667",
+    "evidence": "Journal of Educational Data Mining"
+  },
+  "rowe2015": {
+    "venue_source": "https://api.crossref.org/works/10.1007/978-3-319-19773-9_42",
+    "abstract_source": "https://link.springer.com/chapter/10.1007/978-3-319-19773-9_42",
+    "abstract_sha256": "c29afc9d02293ffade518d35892dfe252412f2a5d1a3e6b1ee24b3bcc450cf9d",
+    "source": "https://api.crossref.org/works/10.1007/978-3-319-19773-9_42",
+    "evidence": "Crossref publication record, conference proceedings. Pages 419-428."
+  },
+  "lan2016": {
+    "venue_source": "https://educationaldatamining.org/EDM2016/proceedings/paper_18.pdf",
+    "abstract_source": "https://people.umass.edu/~andrewlan/papers/16edm-bandits.pdf",
+    "abstract_sha256": "b6a8a0a748be0280509bab7df88312c4b84509a820c3a63344a6e665756be30a",
+    "source": "https://educationaldatamining.org/EDM2016/proceedings/paper_18.pdf",
+    "evidence": "9th International Conference on Educational Data Mining (EDM 2016)"
+  },
+  "rafferty2016": {
+    "venue_source": "https://api.crossref.org/works/10.1111/cogs.12290",
+    "abstract_source": "https://api.crossref.org/works/10.1111/cogs.12290",
+    "abstract_sha256": "b99aa3a7dd5270a65cc5cd65a02d1d7a2701c065bdf49be8ba9bebcfddde248a",
+    "source": "https://api.crossref.org/works/10.1111/cogs.12290",
+    "evidence": "Crossref publication record, journal. Pages 1290-1332."
+  },
+  "gordon2016": {
+    "venue_source": "https://api.crossref.org/works/10.1609/aaai.v30i1.9914",
+    "abstract_source": "https://api.crossref.org/works/10.1609/aaai.v30i1.9914",
+    "abstract_sha256": "678afcece68bff34083aff882211fdd0123a47bd87f44d7042bf21112d90222d",
+    "source": "https://api.crossref.org/works/10.1609/aaai.v30i1.9914",
+    "evidence": "Crossref publication record, conference proceedings."
+  },
+  "williams2016-axis": {
+    "venue_source": "https://api.crossref.org/works/10.1145/2876034.2876042",
+    "abstract_source": "https://api.openalex.org/works/https://doi.org/10.1145/2876034.2876042",
+    "abstract_sha256": "2e1194e248f2abe5f1da668df4bf4a41919a4f4c763f07ce8a0dd316cc72c669",
+    "source": "https://api.crossref.org/works/10.1145/2876034.2876042",
+    "evidence": "Crossref publication record, conference proceedings. Pages 379-388."
+  },
+  "hoiles2016": {
+    "venue_source": "https://proceedings.mlr.press/v48/hoiles16.html",
+    "abstract_source": "https://proceedings.mlr.press/v48/hoiles16.html",
+    "abstract_sha256": "16317e3fa76d6fe6302ba274dae65d47ac9704edd1bc6478a3a1bac2cfe9d470",
+    "source": "https://proceedings.mlr.press/v48/hoiles16.html",
+    "evidence": "33rd International Conference on Machine Learning (ICML 2016), Proceedings of Machine Learning Research 48"
+  },
+  "doroudi2017-rem": {
+    "venue_source": "https://api.crossref.org/works/10.1145/3051457.3051463",
+    "abstract_source": "https://api.openalex.org/works/https://doi.org/10.1145/3051457.3051463",
+    "abstract_sha256": "6ce11583502ed2c486f6b5035d938339193a4e25aed9c87738fc9af38dafe168",
+    "source": "https://api.crossref.org/works/10.1145/3051457.3051463",
+    "evidence": "Crossref publication record, conference proceedings. Pages 3-12."
+  },
+  "reddy2017": {
+    "venue_source": "https://siddharth.io/",
+    "abstract_source": "https://siddharth.io/files/deep-tutor.pdf",
+    "abstract_sha256": "967777e75190fe7eccfdd6ad1a5f55efb6e438cd4d7592bb6c552b11a69cdeb5",
+    "source": "https://siddharth.io/",
+    "additional_source": "https://siddharth.io/files/deep-tutor.pdf",
+    "evidence": "The author lists a NeurIPS 2017 workshop paper. Archival publication not verified."
+  },
+  "segal2018": {
+    "venue_source": "https://arxiv.org/abs/1804.05212v1",
+    "abstract_source": "https://arxiv.org/abs/1804.05212v1",
+    "abstract_sha256": "d44af3975a210c9db93d0e410895d8dc68f456e2167a632c247502a3fc0a6709",
+    "notes": "Repository version 1804.05212v1.",
+    "source": "https://doi.org/10.1007/978-3-319-93846-2_59",
+    "additional_source": "https://doi.org/10.48550/arXiv.1804.05212",
+    "evidence": "AIED 2018 proceedings, pages 317–321. The review cites the arXiv version."
+  },
+  "whitehill2018": {
+    "venue_source": "https://api.crossref.org/works/10.1109/TLT.2017.2692761",
+    "abstract_source": "https://api.openalex.org/works/https://doi.org/10.1109/TLT.2017.2692761",
+    "abstract_sha256": "8da16b6bc51f195f21c8df9f43ffea5832b46d64bff21e0e4fe26bdc55d8c32f",
+    "source": "https://api.crossref.org/works/10.1109/TLT.2017.2692761",
+    "evidence": "Crossref publication record, journal. Pages 152-164."
+  },
+  "shen2018": {
+    "venue_source": "https://api.crossref.org/works/10.1145/3209219.3209232",
+    "abstract_source": "https://api.openalex.org/works/https://doi.org/10.1145/3209219.3209232",
+    "abstract_sha256": "e6889bc21f427487bd2af77e16bc58a81ec862da8db33fbd2bab41e4d745cc61",
+    "source": "https://api.crossref.org/works/10.1145/3209219.3209232",
+    "evidence": "Crossref publication record, conference proceedings. Pages 43-51."
+  },
+  "hunziker2019": {
+    "venue_source": "https://las.inf.ethz.ch/files/hunziker19teaching.pdf",
+    "abstract_source": "https://las.inf.ethz.ch/files/hunziker19teaching.pdf",
+    "abstract_sha256": "d97e27bc540ef9de5085685556d9b98d119b852508a14ee1e106d1b3ae783e92",
+    "source": "https://las.inf.ethz.ch/files/hunziker19teaching.pdf",
+    "evidence": "Advances in Neural Information Processing Systems 32 (NeurIPS 2019)"
+  },
+  "rafferty2019-bandit-inference": {
+    "venue_source": "https://zenodo.org/api/records/3554749",
+    "abstract_source": "https://zenodo.org/api/records/3554749",
+    "abstract_sha256": "6c73f9adadd7166737dc89f74afc01ebb60336902c3d26647b421a0219ab8b84",
+    "source": "https://zenodo.org/records/3554749",
+    "evidence": "Journal of Educational Data Mining"
+  },
+  "park2019": {
+    "venue_source": "https://api.crossref.org/works/10.1609/aaai.v33i01.3301687",
+    "abstract_source": "https://api.crossref.org/works/10.1609/aaai.v33i01.3301687",
+    "abstract_sha256": "46ee24e5d0890b2b8bec40eb9ff44f7c2ebd2f5d81576396e82401ee377ea0d4",
+    "source": "https://api.crossref.org/works/10.1609/aaai.v33i01.3301687",
+    "evidence": "Crossref publication record, conference proceedings. Pages 687-694."
+  },
+  "ausin2019": {
+    "venue_source": "https://files.eric.ed.gov/fulltext/ED599215.pdf",
+    "abstract_source": "https://files.eric.ed.gov/fulltext/ED599215.pdf",
+    "abstract_sha256": "63416ff889bf3fd9f40780493a86730bfff045094cc84e01f6388b53847b8a25",
+    "source": "https://files.eric.ed.gov/fulltext/ED599215.pdf",
+    "evidence": "12th International Conference on Educational Data Mining (EDM 2019)"
+  },
+  "doroudi2019": {
+    "venue_source": "https://api.crossref.org/works/10.1007/s40593-019-00187-x",
+    "abstract_source": "https://link.springer.com/article/10.1007/s40593-019-00187-x",
+    "abstract_sha256": "0a9efd4085926bcd1c5ce849b4c43d0162f49426aa824baebb2fc52378f9d1e1",
+    "source": "https://api.crossref.org/works/10.1007/s40593-019-00187-x",
+    "evidence": "Crossref publication record, journal. Pages 568-620."
+  },
+  "efremov2020": {
+    "venue_source": "https://educationaldatamining.org/files/conferences/EDM2020/papers/paper_83.pdf",
+    "abstract_source": "https://educationaldatamining.org/files/conferences/EDM2020/papers/paper_83.pdf",
+    "abstract_sha256": "9634c10b3f780657fdbdc48c760f7cb211f27f511bca5818b50b704cca86fd35",
+    "source": "https://educationaldatamining.org/files/conferences/EDM2020/papers/paper_83.pdf",
+    "evidence": "13th International Conference on Educational Data Mining (EDM 2020)"
+  },
+  "zhou2020-extended": {
+    "venue_source": "https://api.crossref.org/works/10.24963/ijcai.2020/647",
+    "abstract_source": "https://api.crossref.org/works/10.24963/ijcai.2020/647",
+    "abstract_sha256": "320b68ff5165c0e24c6c52b948337cd86bbb6276bcd03b1318cd4e0cc98a7f00",
+    "source": "https://api.crossref.org/works/10.24963/ijcai.2020/647",
+    "evidence": "Crossref publication record, conference proceedings. Pages 4691-4695."
+  },
+  "bassen2020": {
+    "venue_source": "https://api.crossref.org/works/10.1145/3313831.3376518",
+    "abstract_source": "https://api.openalex.org/works/https://doi.org/10.1145/3313831.3376518",
+    "abstract_sha256": "8189b64b31c2b2a2cb687a946debcdf9ebb96d9928cb2d16441f1c757449e9a4",
+    "source": "https://api.crossref.org/works/10.1145/3313831.3376518",
+    "evidence": "Crossref publication record, conference proceedings. Pages 1-12."
+  },
+  "ausin2020-agency": {
+    "venue_source": "https://api.crossref.org/works/10.1007/978-3-030-52237-7_38",
+    "abstract_source": "https://link.springer.com/chapter/10.1007/978-3-030-52237-7_38",
+    "abstract_sha256": "af0a21e12cefa250a8cf4ef6920502f682603f171a69c5d1113a267c4c5f6379",
+    "source": "https://api.crossref.org/works/10.1007/978-3-030-52237-7_38",
+    "evidence": "Crossref publication record, conference proceedings. Pages 472-485."
+  },
+  "singla2021-opportunities": {
+    "venue_source": "https://arxiv.org/abs/2107.08828",
+    "abstract_source": "https://arxiv.org/abs/2107.08828",
+    "abstract_sha256": "5ddf5e731ce27ba7fbf208fc47bdb5581f66032d5e8c4225d1e05b1fee634389",
+    "notes": "Repository version 2107.08828.",
+    "source": "https://arxiv.org/abs/2107.08828",
+    "evidence": "Full manuscript verified on arXiv. No full proceedings or journal publication confirmed."
+  },
+  "elfazazi2021": {
+    "venue_source": "https://api.crossref.org/works/10.48084/etasr.3905",
+    "abstract_source": "https://api.crossref.org/works/10.48084/etasr.3905",
+    "abstract_sha256": "968366e0561fa62c087ea5519864312a2800c3d37179172ef73611c2f40e0c60",
+    "source": "https://api.crossref.org/works/10.48084/etasr.3905",
+    "evidence": "Crossref publication record, journal. Pages 6637-6644."
+  },
+  "subramanian2021": {
+    "venue_source": "https://rl4ed.org/edm2021/",
+    "abstract_source": "https://rl4ed.org/edm2021/files/spotlights/RL4ED_EDM21_h_11.pdf",
+    "abstract_sha256": "a2d381beee6d10c8e1dc0eb40f1f4c7844343e726295910f9c1cfe3bfa3c6ac7",
+    "source": "https://rl4ed.org/edm2021/",
+    "additional_source": "https://rl4ed.org/edm2021/files/spotlights/RL4ED_EDM21_h_11.pdf",
+    "evidence": "The EDM 2021 workshop confirms a spotlight paper and explicitly states there were no official proceedings. Publication elsewhere not verified."
+  },
+  "cai2021": {
+    "venue_source": "https://api.crossref.org/works/10.1007/s10994-021-05983-y",
+    "abstract_source": "https://link.springer.com/article/10.1007/s10994-021-05983-y",
+    "abstract_sha256": "d679c0a7f77a40a729a3f11d7596851a1e562173e1d177955837a4578bd7b02c",
+    "source": "https://api.crossref.org/works/10.1007/s10994-021-05983-y",
+    "evidence": "Crossref publication record, journal. Pages 2389-2418."
+  },
+  "belfer2022": {
+    "venue_source": "https://api.crossref.org/works/10.1007/978-3-031-11644-5_74",
+    "abstract_source": "https://link.springer.com/chapter/10.1007/978-3-031-11644-5_74",
+    "abstract_sha256": "1aa63fca047feeda09e441b1173b4aa79fbcda9df56171c0903ab35eabebbfee",
+    "source": "https://api.crossref.org/works/10.1007/978-3-031-11644-5_74",
+    "evidence": "Crossref publication record, conference proceedings. Pages 724-730."
+  },
+  "prihar2023": {
+    "venue_source": "https://api.crossref.org/works/10.1145/3565472.3592955",
+    "abstract_source": "https://api.openalex.org/works/https://doi.org/10.1145/3565472.3592955",
+    "abstract_sha256": "ccf72d91e2763222923d727b89bf4eae95021b2f9cc9db6d8f6dd91192ac597f",
+    "source": "https://api.crossref.org/works/10.1145/3565472.3592955",
+    "evidence": "Crossref publication record, conference proceedings. Pages 106-115."
+  },
+  "gao2023-hope": {
+    "venue_source": "https://arxiv.org/abs/2302.09212v1",
+    "abstract_source": "https://arxiv.org/abs/2302.09212v1",
+    "abstract_sha256": "46ace5084c783c8062f627df33772cc9a3070f2248c2944871cacf77c7db99cd",
+    "notes": "Repository version 2302.09212v1.",
+    "source": "https://aamas.csc.liv.ac.uk/Proceedings/aamas2023/pdfs/p1504.pdf",
+    "additional_source": "https://doi.org/10.48550/arXiv.2302.09212",
+    "evidence": "AAMAS 2023 proceedings, starting on page 1504. The review cites the arXiv version."
+  },
+  "abdelshiheed2023": {
+    "venue_source": "https://arxiv.org/abs/2304.09821",
+    "abstract_source": "https://arxiv.org/abs/2304.09821",
+    "abstract_sha256": "4029e61566dc59f4714cb09dda796911e297995113228ca19946d0c375eb2005",
+    "notes": "Repository version 2304.09821.",
+    "source": "https://doi.org/10.1007/978-3-031-36272-9_24",
+    "additional_source": "https://doi.org/10.48550/arXiv.2304.09821",
+    "evidence": "AIED 2023 proceedings, pages 291–303. The review cites the arXiv version."
+  },
+  "scarlatos2024": {
+    "venue_source": "https://arxiv.org/abs/2403.01304v2",
+    "abstract_source": "https://arxiv.org/abs/2403.01304v2",
+    "abstract_sha256": "4e9508403b838f692cb76722e6cbddf5496ba66b3492813c2588622270014380",
+    "notes": "Repository version 2403.01304v2.",
+    "source": "https://doi.org/10.1007/978-3-031-64302-6_20",
+    "additional_source": "https://doi.org/10.48550/arXiv.2403.01304",
+    "evidence": "AIED 2024 proceedings, pages 280–294. The review cites the arXiv version."
+  },
+  "condor2024": {
+    "venue_source": "https://zenodo.org/api/records/12730009",
+    "abstract_source": "https://zenodo.org/api/records/12730009",
+    "abstract_sha256": "0b94b38aeb6d5bb657a38b07ec1061e6b4a364669cd18e5a903d251dc8f71a3b",
+    "source": "https://zenodo.org/records/12730009",
+    "evidence": "Proceedings of the 17th International Conference on Educational Data Mining (EDM 2024)"
+  },
+  "2024-online-narrative": {
+    "venue_source": "https://api.crossref.org/works/10.1609/aaai.v38i21.30365",
+    "abstract_source": "https://api.crossref.org/works/10.1609/aaai.v38i21.30365",
+    "abstract_sha256": "fd13191eeee43954789b945fe3188f1702cdccf939dd38648d4e3e95be57591c",
+    "source": "https://api.crossref.org/works/10.1609/aaai.v38i21.30365",
+    "evidence": "Crossref publication record, conference proceedings. Pages 23191-23199."
+  },
+  "jung2024": {
+    "venue_source": "https://zenodo.org/api/records/12729822",
+    "abstract_source": "https://zenodo.org/api/records/12729822",
+    "abstract_sha256": "62810288b315d48cbdc11aded43229a80ff746f370a3cad16cbb22b260310a8d",
+    "source": "https://zenodo.org/records/12729822",
+    "evidence": "Proceedings of the 17th International Conference on Educational Data Mining (EDM 2024)"
+  },
+  "islam2024": {
+    "venue_source": "https://zenodo.org/api/records/12729786",
+    "abstract_source": "https://zenodo.org/api/records/12729786",
+    "abstract_sha256": "31ddc746941c92915dac6f7a489e699e8c3d755c33ef9bdbac8b757a65fd4862",
+    "source": "https://zenodo.org/records/12729786",
+    "evidence": "Proceedings of the 17th International Conference on Educational Data Mining (EDM 2024)"
+  },
+  "alam2024": {
+    "venue_source": "https://zenodo.org/api/records/12729806",
+    "abstract_source": "https://zenodo.org/api/records/12729806",
+    "abstract_sha256": "b614ced35c73ddf2138d18579671e1b19a0ba8ee03fa5c742b852589375356d4",
+    "source": "https://zenodo.org/records/12729806",
+    "evidence": "Proceedings of the 17th International Conference on Educational Data Mining (EDM 2024)"
+  },
+  "sonkar2024": {
+    "venue_source": "https://api.crossref.org/works/10.18653/v1/2024.findings-emnlp.797",
+    "abstract_source": "https://aclanthology.org/2024.findings-emnlp.797/",
+    "abstract_sha256": "70aade1196364c6386169b05b144369c28a221ba7d3a4edad5353034975073bc",
+    "source": "https://api.crossref.org/works/10.18653/v1/2024.findings-emnlp.797",
+    "evidence": "Crossref publication record, conference proceedings. Pages 13641-13650."
+  },
+  "ruan2024": {
+    "venue_source": "https://api.crossref.org/works/10.1007/s10994-023-06423-9",
+    "abstract_source": "https://link.springer.com/article/10.1007/s10994-023-06423-9",
+    "abstract_sha256": "7c23ac716747f65e6fa3e1cad5bb4474ecb06bc91b1fec78eb5303ccb729650f",
+    "source": "https://api.crossref.org/works/10.1007/s10994-023-06423-9",
+    "evidence": "Crossref publication record, journal. Pages 3023-3048."
+  },
+  "scarlatos2025": {
+    "venue_source": "https://api.crossref.org/works/10.1007/978-3-031-98414-3_18",
+    "abstract_source": "https://link.springer.com/chapter/10.1007/978-3-031-98414-3_18",
+    "abstract_sha256": "f96e4ddac137e0e7344a1addd9a3f1ccfa54ea1e871f34ba4345fc802c9f6d74",
+    "source": "https://api.crossref.org/works/10.1007/978-3-031-98414-3_18",
+    "evidence": "Crossref publication record, conference proceedings. Pages 251-266."
+  },
+  "riedmann2025-testing": {
+    "venue_source": "https://ifaamas.csc.liv.ac.uk/Proceedings/aamas2025/pdfs/p1764.pdf",
+    "abstract_source": "https://ifaamas.csc.liv.ac.uk/Proceedings/aamas2025/pdfs/p1764.pdf",
+    "abstract_sha256": "a50a2b6f0e6993aff0fa396cb709f4ea728f00535f710bb4aca7ac040644d713",
+    "source": "https://ifaamas.csc.liv.ac.uk/Proceedings/aamas2025/pdfs/p1764.pdf",
+    "evidence": "24th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2025)"
+  },
+  "riedmann2025": {
+    "venue_source": "https://api.crossref.org/works/10.1007/s40593-025-00494-6",
+    "abstract_source": "https://link.springer.com/article/10.1007/s40593-025-00494-6",
+    "abstract_sha256": "c9a7d154fa108486c4827f1cdce20317b409961cc2093c56ba14f4dcd783eff7",
+    "source": "https://api.crossref.org/works/10.1007/s40593-025-00494-6",
+    "evidence": "Crossref publication record, journal. Pages 2669-2723."
+  },
+  "2025-llm-pedagogy": {
+    "venue_source": "https://api.crossref.org/works/10.18653/v1/2025.emnlp-main.15",
+    "abstract_source": "https://aclanthology.org/2025.emnlp-main.15/",
+    "abstract_sha256": "f223d7bbefd70bafc230d9b822c097b003240a48bac56a1768d91deefc9913f0",
+    "source": "https://api.crossref.org/works/10.18653/v1/2025.emnlp-main.15",
+    "evidence": "Crossref publication record, conference proceedings. Pages 272-292."
+  },
+  "2025-million-bandits": {
+    "venue_source": "https://arxiv.org/abs/2508.00270v1",
+    "abstract_source": "https://arxiv.org/abs/2508.00270v1",
+    "abstract_sha256": "966bf82fd271409e7d81f2f6f39f8982bc1b40eb82ba338da4959a465cc3c56c",
+    "notes": "Repository version 2508.00270v1.",
+    "source": "https://arxiv.org/abs/2508.00270v1",
+    "evidence": "Full manuscript verified on arXiv. No full proceedings or journal publication confirmed."
+  },
+  "tio2025-eduqate": {
+    "venue_source": "https://www.ifaamas.org/Proceedings/aamas2025/pdfs/p2042.pdf",
+    "abstract_source": "https://www.ifaamas.org/Proceedings/aamas2025/pdfs/p2042.pdf",
+    "abstract_sha256": "19e06cbe05eb16b90f1d2a5772b2306e853ed6f19595166c9a3873ca7da18010",
+    "source": "https://www.ifaamas.org/Proceedings/aamas2025/pdfs/p2042.pdf",
+    "evidence": "24th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2025)"
+  },
+  "chung2026": {
+    "venue_source": "https://arxiv.org/abs/2608.16907",
+    "abstract_source": "https://arxiv.org/abs/2608.16907",
+    "abstract_sha256": "b09d108570d115dc0bf6edee287b507775d96a922d62dbd45b1d3ed1a3539b4d",
+    "notes": "Repository version 2608.16907.",
+    "source": "https://arxiv.org/abs/2608.16907",
+    "additional_source": "https://doi.org/10.5465/AMPROC.2026.17622abstract",
+    "evidence": "The Academy of Management item is an abstract. The full paper is verified as an arXiv preprint."
+  },
+  "kadir2026-rankcert": {
+    "venue_source": "https://arxiv.org/abs/2609.26069v1",
+    "abstract_source": "https://arxiv.org/abs/2609.26069v1",
+    "abstract_sha256": "c4ee6d8f4149b62db760d6b84f8bcafc8817225933afa9df2234c69dbc2a3ba3",
+    "notes": "Repository version 2609.26069v1.",
+    "source": "https://arxiv.org/abs/2609.26069v1",
+    "evidence": "The arXiv record mentions submission. Current review status is unconfirmed."
+  },
+  "olukola2026": {
+    "venue_source": "https://arxiv.org/abs/2604.04237",
+    "abstract_source": "https://arxiv.org/abs/2604.04237",
+    "abstract_sha256": "35e2e6c11a09751bcc5f37af2277f1b87409d4e4a9bf50b3a4b928d638aba62a",
+    "notes": "Repository version 2604.04237.",
+    "source": "https://arxiv.org/abs/2604.04237",
+    "evidence": "The arXiv record mentions submission. Current review status is unconfirmed."
+  },
+  "sequencecomplexity2026": {
+    "venue_source": "https://arxiv.org/abs/2608.05455",
+    "abstract_source": "https://arxiv.org/abs/2608.05455",
+    "abstract_sha256": "cb8fa36f8d8ed55813ad321e5f0b4919e89708fb4480677d004e805332735ee8",
+    "notes": "Repository version 2608.05455.",
+    "source": "https://arxiv.org/abs/2608.05455",
+    "evidence": "Full manuscript verified on arXiv. No full proceedings or journal publication confirmed."
+  },
+  "doroudi2019-issue-correction": {
+    "source": "https://api.crossref.org/works/10.1007/s40593-019-00192-0",
+    "evidence": "Published correction notice. Crossref registers it as a journal article, volume 30, page 536."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "check": "tsc --noEmit && prettier --check src tests/browser",
+    "test": "node tests/browser/test-paper-links.mjs && node tests/browser/test-advanced.mjs && node tests/browser/test-spacecraft.mjs",
+    "build:pages": "tsc --noEmit && vite build --mode pages --base ./ --outDir dist-pages && python3 scripts/build_pages.py",
+    "preview:pages": "vite preview --outDir dist-pages",
+    "test:pages": "node tests/browser/pages.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@react-three/drei": "10.7.7",
+    "@react-three/fiber": "9.4.2",
+    "@react-three/postprocessing": "3.0.4",
+    "d3": "7.9.0",
+    "katex": "0.16.27",
+    "lucide-react": "0.562.0",
+    "postprocessing": "6.38.2",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-markdown": "10.1.0",
+    "rehype-katex": "7.0.1",
+    "remark-math": "6.0.0",
+    "three": "0.180.0",
+    "zustand": "5.0.9"
+  },
+  "devDependencies": {
+    "@huggingface/tokenizers": "0.2.0",
+    "@types/d3": "7.4.3",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "0.180.0",
+    "onnxruntime-web": "1.22.0",
+    "playwright": "1.59.1",
+    "prettier": "^3.6.2",
+    "pyodide": "0.29.3",
+    "typescript": "5.9.3",
+    "vite": "7.3.1"
+  }
+}

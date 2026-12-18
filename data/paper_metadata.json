@@ -1,0 +1,614 @@
+[
+  {
+    "id": "liu1960",
+    "venue": "Massachusetts Institute of Technology, Department of Electrical Engineering (M.S. thesis)",
+    "status": "Published",
+    "publicationFormat": "Thesis or dissertation"
+  },
+  {
+    "id": "smallwood1962-article",
+    "venue": "Computers and Automation",
+    "status": "Published",
+    "publicationFormat": "Magazine article"
+  },
+  {
+    "id": "groen1966",
+    "publicationFormat": "Technical report",
+    "status": "Published",
+    "abstract": "This paper is concerned with showing how certain instructional problems can be reformulated as problems in the mathematical theory of optimization. A common instructional paradigm is outlined and a notational system is proposed which allows the paradigm to be restated as a multi-stage decision process with an explicit mathematical learning model. embedded within it. The notion of an optimal stimulus presentation strategy is introduced and some problems involved in determining such a strategy are discussed. A brief description of dynamic programming is used to illustrate how optimal strategies might be discovered in practical situations.",
+    "venue": "Stanford University, Institute for Mathematical Studies in the Social Sciences, Technical Report 92"
+  },
+  {
+    "id": "pask1966",
+    "abstract": "Teaching contains both an information part and control part. The efficient control of human learning can be obtained only by using an adaptive system which is able to change the course and the level of teaching according to the successes of learning subjects.",
+    "venue": "Kybernetika",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "dear1967",
+    "abstract": "This study was concerned with the implementation of certain mathematical results that give optimal ways to present stimulus items in learning experiments. This optimization theory is based on a stimulus-sampling model of a learning experiment. We assumed that this particular model of learning would describe paired-associate learning and then compared the effects of training subjects in several paired-associate experiments by the optimal strategy and by another simple presentation strategy. Our empirical results did not support the adequacy of the assumed model of learning for representing the learning processes in these experiments. In particular, it appears that suitable models of these learning situations must incorporate some mode of representation of short-term retention.",
+    "venue": "Behavioral Science",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "smallwood1968",
+    "abstract": "The development of computer-directed instruction in which the learning protocol is tailored to each student on the basis of his learning history requires a means by which the many different trajectories open to a student can be resolved. Such an optimization procedure can be constructed to reduce the long and costly calculations associated with straight-forward decision tree optimization calculation. In this procedure the decision logic acts on the basis of the student's history, including his most recent response. A quantitative representation of the purpose of the instruction and the costs of alternative routes is weighted by the probability of the student's following that route. This defines the maximum expected total utility for a student with a given history, the optimization equation. By then using this technique with general models of learning behavior and a branching network design, the optimum alternative at each level in the branching network can be stated. Using such an optimization policy, the total expected instructional cost is sixty to eighty per cent higher than the optimum policy. (BB)"
+  },
+  {
+    "id": "laubsch1969",
+    "publicationFormat": "Technical report",
+    "status": "Published",
+    "venue": "Stanford University, Institute for Mathematical Studies in the Social Sciences, Technical Report 151"
+  },
+  {
+    "id": "atkinson1972-ingredients-tr",
+    "publicationFormat": "Technical report",
+    "status": "Published",
+    "abstract": "The requirements for a theory of instruction are discussed and summarized in the following list of criteria: 1) a model of the learning process; 2) specification of admissible instructional actions; 3) specification of instructional objectives; 4) a measurement scale that permits costs to be assigned to each of the instructional actions and payoffs to the achievement of instructional objectives. If these four elements can be given a precise interpretation, then in general it is possible to derive optimal instructional strategies. In terms of these criteria it is clear that a theory of instruction is, in fact, a special case of what has come to be known in the mathematical and engineering literature as optimal control theory. Precisely the same problems are posed in the area of instruction except that the system to be controlled is the human learner, rather than a machine or a group of industries. To the extent that the above four criteria can be formulated explicitly, methods of the control theory can be used to derive optimal instructional strategies. Two examples involving the derivation of optimal strategies are considered in this paper. One deals with the development of a computer-assisted instruction program for teaching initial reading in the early grades; the second example deals with learning a foreign-language vocabulary. In both cases, analyses based on control theoretic principles proved to be highly advantageous.",
+    "venue": "Stanford University, Institute for Mathematical Studies in the Social Sciences, Technical Report 187"
+  },
+  {
+    "id": "atkinson1972-vocabulary",
+    "abstract": "The problem is to optimize the learning of a large German-English vocabulary. Four optimization strategies are proposed and evaluated experimentally. The first strategy involves presenting items in a random order and serves as a benchmark against which the others can be evaluated. The second strategy permits 5 to determine on each trial of the experiment which item is to be presented, thus placing instruction under learner control. The third and fourth strategies are based on a mathematical model of the learning process; these strategies are computer controlled and take account of S's response history in making decisions about which items to present next. Performance on a delayed test administered 1 wk. after the instructional session indicated that the learner-controlled strategy yielded a gain of 53% when compared to the random procedure, whereas the best of the two computer-controlled strategies yielded a gain of 108%. Implications of the work for a theory of instruction are considered.",
+    "venue": "Journal of Experimental Psychology",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "kimball1973",
+    "publicationFormat": "Technical report",
+    "status": "Published",
+    "abstract": "Research constructed a computer-assisted instruction (CAI) tutor which could transmit problem solving heuristics, choose examples, handle examples from a range of students, and learn superior student heuristics. Using a student subject model and tutorial strategy, an experiment was conducted with 284 problems. Subject response data indicated the information updating and student learning models could be considered separately since response discontinuities were related to instances of entering failure states. Students made 0.101 fewer additional steps per problem worked than the tutor and 0.011 fewer failures per problem step. Students improved 25% of the solutions and the tutor acquired some novel solutions. The research clarified the definition of a tutor in CAI, established a methodology for problem solving heuristics, defined and supported a model of how student heuristics change after failure, implemented a scheme for tutor improvement, and combined the results of research in symbolic integration and algebraic simplification for use in CAI. Future research should investigate the role of failure in strategy changes, convergence in problem solving, quantitative measures in CAI tutoring, and tutors for other subjects. (LB)",
+    "venue": "Stanford University, Institute for Mathematical Studies in the Social Sciences, Technical Report 206"
+  },
+  {
+    "id": "smallwoodsondik1973",
+    "abstract": "This paper formulates the optimal control problem for a class of mathematical models in which the system to be controlled is characterized by a finite-state discrete-time Markov process. The states of this internal process are not directly observable by the controller; rather, he has available a set of observable outputs that are only probabilistically related to the internal state of the system. The formulation is illustrated by a simple machine-maintenance example, and other specific application areas are also discussed. The paper demonstrates that, if there are only a finite number of control intervals remaining, then the optimal payoff function is a piecewise-linear, convex function of the current state probabilities of the internal Markov process. In addition, an algorithm for utilizing this property to calculate the optimal control policy and payoff function for any finite horizon is outlined. These results are illustrated by a numerical example for the machine-maintenance problem.",
+    "venue": "Operations Research",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "wollmer1973",
+    "abstract": "A mathematical model for computer aided instruction is developed. It is assumed that the course is divided into a hierarchy of levels of difficulty. These levels are such that if a student is able to perform successfully at a given level of difficulty, he can also perform successfully at all levels of lesser difficulty. Furthermore, if a student performs successfully at one level, it increases his probability of being able to perform successfully at the next higher level of difficulty. Given the initial vector of probabilities for successful performance at each level, the vector describing how these probabilities change with successful performances at each level, and the expected times it takes to attempt a successful performance at each level, this model computes an instructional sequence that minimizes the expected time required for the student to complete the course by performing successfully at the highest level of difficulty. Dynamic programming is used to find this sequence.",
+    "venue": "University of Southern California, Behavioral Technology Laboratories, Technical Report 72",
+    "status": "Published",
+    "publicationFormat": "Technical report"
+  },
+  {
+    "id": "stinaff1973",
+    "abstract": "The problem of structuring sequences of instructional stimuli such that learning is optimized may be modelled as a sequential decision problem with an imbedded mathematical model of learning providing a criterion function. Three types of optimization methods for such a representation have been investigated for the specific case of paired-associate learning using the single-operator linear model, the one-element model, or the random-trial increments model. Globally optimal exhaustive-search methods, such as Dynamic Programming, have been found to be impractical for all but the simplest problems, due to inherent dimensionality limitations. Algorithmic methods, whereby the optimal decision at each step may be specified immediately without recourse to extensive look-ahead search, appear to be sufficient for the models investigated, primarily due to the absence of stimulus interaction. An optimal algorithm is specified for a class of learning models which includes the linear, one-element, and RTI models as special cases. Certain previously reported optimal algorithms are shown to be special cases of this algorithm. Finally, a heuristic search technique is outlined as a possible optimization method for problems too large for exhaustive-search solution and too complex for algorithmic solution.",
+    "venue": "Clemson University, College of Engineering (final report)",
+    "status": "Published",
+    "publicationFormat": "Technical report"
+  },
+  {
+    "id": "chant1973",
+    "abstract": "The problem of allocating instructional effort to two interrelated blocks of learning material is studied. In many learning environments, the amount of material that has been mastered in one area of study affects the learning rate in another distinct but related area, for example, the curriculum subjects of mathematics and engineering. A model is developed that describes this phenomenon, and the Pontryagin Maximum Principle of control theory is applied to determine optimal instructional policies based on the model. The nature of this optimal solution is to allocate instructional effort so that the learner follows a maximal average learning rate “turnpike” path until near the end of the study period and then concentrates on only one strand. This strategy, when applied to a more realistic stochastic model, defines a closed-loop feedback controller that determines daily instructional allocation based on the best current estimate of how much the student has learned.",
+    "venue": "Journal of Mathematical Psychology",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "atkinson1974",
+    "publicationFormat": "Technical report",
+    "status": "Published",
+    "abstract": "A series of experiments to discover the optimal learning situation were conducted using computer-assisted instruction based on a mathematical model. The instructional systems were adaptive in that the sequence of instruction varied according to a given student's performance history, and the program was organized to modify itself automatically as more students completed their course and their records were fed back. Courses taught included computer programing for the junior-college level, reading for the first three grades of elementary school, and a foreign-language vocabulary program for colleges. It was concluded that an optimal learning situation could be designed if the following elements were clearly specified: (1) the set of admissible instruction actions; (2) the instructional objectives; (3) a measurement scale that permits costs to be assigned to each of the instructional actions and payoffs to the achievements of instructional objectives; (4) a model of the learning process. It was further concluded that a learning situation will result only if it is realized that the instructional theory must be modified to fit the learning process and that the theory of instruction will influence research on learning. (SK)",
+    "venue": "Stanford University, Institute for Mathematical Studies in the Social Sciences, Technical Report 240"
+  },
+  {
+    "id": "wollmer1975",
+    "abstract": "Two CAI programs in electronics and trigonometry were written to test the Wollmer Markov Model for optimizing hierarchical learning; calibration samples totalling 110 students completed these programs. Since the model postulated that transfer effects would be a function of amount of practice, half the students were required to complete one practice problem successfully before moving to the next stage; the other half had to do two practice problems successfully. All students completed the courses satisfactorily. Practice effects were small; students who had one success in each stage did about as well as those who had two successes. The Wollmer model was thus not suitable for optimizing instruction, in terms of minimizing overall time, in these particular courses. Perhaps the main reason for this result was that, as the student works up to the top of the hierarchy, the sheer number of subskills involved in the final task becomes a major determinant of performance time, and number of practice trials has a relatively minor effect, unless a very large number of practice trials is given.",
+    "venue": "University of Southern California, Behavioral Technology Laboratories, Technical Report 76",
+    "status": "Published",
+    "publicationFormat": "Technical report"
+  },
+  {
+    "id": "wollmer1976-infinite",
+    "publicationFormat": "Technical report",
+    "status": "Published",
+    "abstract": "This paper describes a system that may be in any one of states 1,2,...,N. The true state of the system is not known with certainty and consequently is described by a probability vector. At each stage an action must be chosen from a finite set. Each possible action returns an expected reward, transforms the system to a new state in accordance with a Markov transition matrix, and yields an observable outcome. It is required to determine an action for each possible state vector in order to maximize the total expected reward over an infinite time horizon under a discount factor, β, where 0<β<1. The problem of finding the total maximum discounted reward as a function of the probability state vector may be formulated as a linear program with an infinite number of constraints. The reward function may be expressed as an N dimensional Maclaurin series and in this paper it is approximated by a partial series consisting of terms up to degree n. The coefficients in this series are also determined as an optimal solution to a linear program with an infinite number of constraints. A sequence of related finitely constrained linear programs are solved which generate a sequence of solutions that converge to a local minimum for the infinitely constrained program. It is an open question as to whether this local minimum is actually a global minimum. However it should be noted that the function being approximated is convex and consequently has the property that any local minimum is a global one as well.",
+    "venue": "University of Southern California, Department of Psychology, Technical Report 77"
+  },
+  {
+    "id": "towne1978",
+    "abstract": "This is the Final Report for Contract N00014-75-C-0838, covering a period of three and three-quarter years from January 1975 to September 1978. Research was performed in two major areas: instructional theory and development of a generalized maintenance trainer-simulator. The domain of instructional theory included five related research projects. These were the effects of visual analogies of abstract concepts, Markov decision models for instructional sequence optimization, electrophysiological correlates of cognitive processing, cognitive strategies for text processing, and heuristic techniques for logical problem solution. The work on the development of the maintenance trainer-simulator included tests of the system in Navy School environments and led to a project to further develop the system for regular use in Navy schools. In addition to producing instructional systems which are now being developed for use in Navy schools, this contract produced fourteen technical reports, seven chapters in books or articles in journals, and nine papers for professional meetings.",
+    "venue": "University of Southern California, Behavioral Technology Laboratories (final report)",
+    "status": "Published",
+    "publicationFormat": "Technical report"
+  },
+  {
+    "id": "horwood1993",
+    "abstract": "SAKI is a self-adaptive touch-typing tutor with a pedigree dating back to the mid-1950s. Even in its most recent form it eschews the temptation to present itself with the trimmings now commonly associated with microcomputer products. This paper argues that while the absence of such features may be a limiting factor in the commercial success of the program, SAKI is nevertheless a prime example of the way in which a computer can successfully react to and interact with a user, and indeed one which would actually lose educational value if it were to undergo an interface-lift. It should be noted that Eurotech is the official distributor of SAKI",
+    "venue": "ALT-J",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "beck1998",
+    "venue": "AAAI 1998",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "beck2000",
+    "abstract": "We have constructed ADVISOR, a two-agent machine learning architecture for intelligent tutoring systems (ITS). The purpose of this architecture is to centralize the reasoning of an ITS into a single component to allow customization of teaching goals and to simplify improving the ITS. The first agent is responsible for learning a model of how students perform using the tutor in a variety of contexts. The second agent is provided this model of student behavior and a goal specifying the desired educational objective. Reinforcement learning is used by this agent to derive a teaching policy that meets the specified educational goal. Component evaluation studies show each agent performs adequately in isolation. We have also conducted an evaluation with actual students of the complete architecture. Results show ADVISOR was successful in learning a teaching policy that met the educational objective provided. Although this set of machine learning agents has been integrated with a specific intelligent tutor, the general technique could be applied to a broad class of ITS.",
+    "venue": "AAAI 2000",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "iglesias2003",
+    "abstract": "The definition of effective pedagogical strategies for coaching and tutoring students according to their needs is one of the most important issues in Adaptive and Intelligent Educational Systems (AIES). The use of a Reinforcement Learning (RL) model allows the system to learn automatically how to teach to each student individually, only based on the acquired experience with other learners with similar characteristics, like a human tutor does. The application of this artificial intelligence technique, RL, avoids to define the teaching strategies by learning action policies that define what, when and how to teach. In this paper we study the performance of the RL model in a DataBase Design (DBD) AIES, where this performance is measured on number of students required to acquire efficient teaching strategies.",
+    "venue": "Informatics in Education",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "tetreault2006",
+    "abstract": "Given the growing complexity of tasks that spoken dialogue systems are trying to handle, Reinforcement Learning (RL) has been increasingly used as a way of automatically learning the best policy for a system to make. While most work has focused on generating better policies for a dialogue manager, very little work has been done in using RL to construct a better dialogue state. This paper presents a RL approach for determining what dialogue features are important to a spoken dialogue tutoring system. Our experiments show that incorporating dialogue factors such as dialogue acts, emotion, repeated concepts and performance play a significant role in tutoring and should be taken into account when designing dialogue systems.",
+    "venue": "11th Conference of the European Chapter of the Association for Computational Linguistics (EACL 2006)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "sarma2007",
+    "abstract": "Many Intelligent Tutoring Systems have been developed using different Artificial Intelligence techniques. In this paper we propose to use Reinforcement Learning for building an intelligent tutoring system to teach autistic students, who can’t communicate well with others. In reinforcement learning, a policy is updated for taking appropriate action to teach the student. The main advantage of using reinforcement learning is that, it eliminates the need for encoding pedagogical rules. Various issues in using reinforcement learning for intelligent tutoring systems are discussed in this paper.",
+    "venue": "Home Informatics and Telematics: ICT for The Next Billion",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "pavlik2008",
+    "abstract": "By balancing the spacing effect against the effects of recency and frequency, this paper explains how practice may be scheduled to maximize learning and retention. In an experiment, an optimized condition using an algorithm determined with this method was compared with other conditions. The optimized condition showed significant benefits with large effect sizes for both improved recall and recall latency. The optimization method achieved these benefits by using a modeling approach to develop a quantitative algorithm, which dynamically maximizes learning by determining for each item when the balance between increasing temporal spacing (that causes better long-term recall) and decreasing temporal spacing (that reduces the failure related time cost of each practice) means that the item is at the spacing interval where long-term gain per unit of practice time is maximal. As practice repetitions accumulate for each item, items become stable in memory and this optimal interval increases.",
+    "venue": "Journal of Experimental Psychology: Applied",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "iglesias2009a",
+    "abstract": "One of the most important issues in Adaptive and Intelligent Educational Systems (AIES) is to define effective pedagogical policies for tutoring students according to their needs. This paper proposes to use Reinforcement Learning (RL) in the pedagogical module of an educational system so that the system learns automatically which is the best pedagogical policy for teaching students. One of the main characteristics of this approach is its ability to improve the pedagogical policy based only on acquired experience with other students with similar learning characteristics. In this paper we study the learning performance of the educational system through three important issues. Firstly, the learning convergence towards accurate pedagogical policies. Secondly, the role of exploration/exploitation strategies in the application of RL to AIES. Finally, a method for reducing the training phase of the AIES.",
+    "venue": "Applied Intelligence",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "brunskill2010-multiuser",
+    "abstract": "Quality primary education is a key focus in development. Educational software has the potential to help teachers provide good education. Due to limited computer resources in low-income schools, there has been substantial ICTD interest on multiple-user educational tools. Building on the foundation of research that addressed the technical problems and the human-computer-interface (HCI) concerns of multiple-input interfaces, our work on the educational game MultiLearn+ focuses on the potential educational benefits of multi-user systems. In contrast to prior ICTD multi-input educational designs, MultiLearn+ adapts the educational experience for each student within the group setting. This personalization may better meet individual students’ needs. Our experimental results show that the adaptive capabilities of MultiLearn+ help even the competition between differing student backgrounds and abilities in a competitive game, increasing the probability that students will remain engaged and challenged.",
+    "venue": "International Conference on Information and Communication Technologies and Development (ICTD 2010)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "folsom2010",
+    "abstract": "A promising application area for proactive assistant agents is automated tutoring and training. Intelligent tutoring systems (ITSs) assist tutors and tutees by automating diagnosis and adaptive tutoring. These tasks are well modeled by a partially observable Markov decision process (POMDP) since it accounts for the uncertainty inherent in diagnosis. However, an important aspect of making POMDP solvers feasible for real-world problems is selecting appropriate representations for states, actions, and observations. This paper studies two scalable POMDP state and observation representations. State queues allow POMDPs to temporarily ignore less-relevant states. Observation chains represent information in independent dimensions using sequences of observations to reduce the size of the observation set. Preliminary experiments with simulated tutees suggest the experimental representations perform as well as lossless POMDPs, and can model much larger problems.",
+    "venue": "Proactive Assistant Agents: Papers from the AAAI Fall Symposium (FS-10-07)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "barnes2010",
+    "abstract": "In building intelligent tutoring systems, it is critical to be able to understand and diagnose student responses in interactive problem solving. However, building this understanding into a computer-based intelligent tutor is a time-intensive process usually conducted by subject experts. Much of this time is spent in building production rules that model all the ways a student might solve a problem. In our prior work, we proposed a novel application of Markov decision processes (MDPs) to automatically generate hints for an intelligent tutor that learns. We demonstrate the feasibility of this approach by extracting MDPs from four semesters of student solutions in a logic proof tutor, and calculating the probability that we will be able to generate hints for students at any point in a given problem. Our past results indicated that extracted MDPs and our proposed hint-generating functions will be able to provide hints over 80% of the time. Our results also indicated that we can provide valuable tradeoffs between hint specificity and the amount of data used to create an MDP.",
+    "venue": "Educational Technology & Society",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "malpani2011",
+    "abstract": "In this paper, we present a Personalized Intelligent Tutoring System that uses Reinforcement Learning techniques to implicitly learn teaching rules and provide instructions to students based on their needs. The system works on coarsely labeled data with minimum expert knowledge to ease extension to newer domains.",
+    "venue": "International Florida Artificial Intelligence Research Society Conference (FLAIRS 2011)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "rafferty2011",
+    "abstract": "Both human and automated tutors must infer what a student knows and plan future actions to maximize learning. Though substantial research has been done on tracking and modeling student learning, there has been significantly less attention on planning teaching actions and how the assumed student model impacts the resulting plans. We frame the problem of optimally selecting teaching actions using a decision-theoretic approach and show how to formulate teaching as a partially-observable Markov decision process (POMDP) planning problem. We consider three models of student learning and present approximate methods for finding optimal teaching actions given the large state and action spaces that arise in teaching. An experimental evaluation of the resulting policies on a simple concept-learning task shows that framing teacher action planning as a POMDP can accelerate learning relative to baseline performance.",
+    "venue": "Artificial Intelligence in Education (AIED 2011)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "green2011",
+    "abstract": "We propose an intelligent tutoring system that constructs a curriculum of hints and problems in order to teach a student skills with a rich dependency structure. We provide a template for building a multi-layered Dynamic Bayes Net to model this problem and describe how to learn the parameters of the model from data. Planning with the DBN then produces a teaching policy for the given domain. We test this end-to-end curriculum design system in two human-subject studies in the areas of finite field arithmetic and artificial language and show this method performs on par with hand-tuned expert policies.",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "stamper2011-trial",
+    "abstract": "In our prior work we showed it was feasible to augment a logic tutor with a data-driven Hint Factory that uses data to automatically generate context-specific hints for an existing computer aided instructional tool. Here we investigate the impact of automatically generated hints on educational outcomes in a robust experiment that shows that hints help students persist in deductive logic courses. Three instructors taught two semester-long courses, each teaching one semester using a logic tutor with hints, and one semester using the tutor without hints, controlling for the impact of different instructors on course outcomes. Our results show that students in the courses using a logic tutor augmented with automatically generated hints attempted and completed significantly more logic proof problems, were less likely to abandon the tutor, and performed significantly better on a post-test implemented within the tutor.",
+    "venue": "Artificial Intelligence in Education (AIED 2011)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "chi2011",
+    "abstract": "For many forms of e-learning environments, the system’s behavior can be viewed as a sequential decision process wherein, at each discrete step, the system is responsible for selecting the next action to take. Pedagogical strategies are policies to decide the next system action when there are multiple ones available. In this project we present a Reinforcement Learning (RL) approach for inducing effective pedagogical strategies and empirical evaluations of the induced strategies. This paper addresses the technical challenges in applying RL to Cordillera, a Natural Language Tutoring System teaching students introductory college physics. The algorithm chosen for this project is a model-based RL approach, Policy Iteration, and the training corpus for the RL approach is an exploratory corpus, which was collected by letting the system make random decisions when interacting with real students. Overall, our results show that by using a rather small training corpus, the RL-induced strategies indeed measurably improved the effectiveness of Cordillera in that the RL-induced policies improved students’ learning gains significantly.",
+    "venue": "User Modeling and User-Adapted Interaction",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "pietquin2011",
+    "abstract": "In this paper, we present a general method for optimizing a tutoring system with a target application in the domain of second language acquisition. More specifically, the optimisation process aims at learning the best sequencing strategy for switching between teaching and evaluation sessions so as to maximise the increase of knowledge of the learner in an adapted manner. The most important feature of the proposed method is that it is able to learn an optimal strategy from a fixed set of data, collected with a hand-crafted strategy. This way, no model (neither cognitive nor probabilistic) of learners is required but only observations of their behavior when interacting with a simple (non-optimal) system. To do so, a particular batch-mode approximate dynamic programming algorithm is used, namely the Least Square Policy Iteration algorithm. Experiments on simulated data provide promising results.",
+    "venue": "Speech and Language Technology in Education (SLaTE 2011)",
+    "status": "Published",
+    "publicationFormat": "Workshop paper"
+  },
+  {
+    "id": "stamper2013",
+    "abstract": "We have augmented the Deep Thought logic tutor with a Hint Factory that generates data-driven, context-specific hints for an existing computer aided instructional tool. We investigate the impact of the Hint Factory's automatically generated hints on educational outcomes in a switching replications experiment that shows that hints help students persist in a deductive logic proofs tutor. Three instructors taught two semester-long courses, each teaching one semester using a logic tutor with hints, and one semester using the tutor without hints, controlling for the impact of different instructors on course outcomes. Our results show that students in the courses using a logic tutor augmented with automatically generated hints attempted and completed significantly more logic proof problems, were less likely to abandon the tutor, performed significantly better on a post-test implemented within the tutor, and achieved higher grades in the course.",
+    "venue": "International Journal of Artificial Intelligence in Education",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "lindsey2013",
+    "abstract": "Psychologists are interested in developing instructional policies that boost student learning. An instructional policy specifies the manner and content of instruction. For example, in the domain of concept learning, a policy might specify the nature of exemplars chosen over a training sequence. Traditional psychological studies compare several hand-selected policies, e.g., contrasting a policy that selects only difficult-to-classify exemplars with a policy that gradually progresses over the training sequence from easy exemplars to more difficult (known as {\\em fading}). We propose an alternative to the traditional methodology in which we define a parameterized space of policies and search this space to identify the optimum policy. For example, in concept learning, policies might be described by a fading function that specifies exemplar difficulty over time. We propose an experimental technique for searching policy spaces using Gaussian process surrogate-based optimization and a generative model of student performance. Instead of evaluating a few experimental conditions each with many human subjects, as the traditional methodology does, our technique evaluates many experimental conditions each with a few subjects. Even though individual subjects provide only a noisy estimate of the population mean, the optimization method allows us to determine the shape of the policy space and identify the global optimum, and is as efficient in its subject budget as a traditional A-B comparison. We evaluate the method via two behavioral studies, and suggest that the method has broad applicability to optimization problems involving humans in domains beyond the educational arena.",
+    "venue": "Advances in Neural Information Processing Systems 26 (NeurIPS 2013)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "lindsey2014",
+    "abstract": "Human memory is imperfect; thus, periodic review is required for the long-term preservation of knowledge and skills. However, students at every educational level are challenged by an ever-growing amount of material to review and an ongoing imperative to master new material. We developed a method for efficient, systematic, personalized review that combines statistical techniques for inferring individual differences with a psychological theory of memory. The method was integrated into a semester-long middle-school foreign-language course via retrieval-practice software. Using a cumulative exam administered after the semester’s end, we compared time-matched review strategies and found that personalized review yielded a 16.5% boost in course retention over current educational practice (massed study) and a 10.0% improvement over a one-size-fits-all strategy for spaced study.",
+    "venue": "Psychological Science",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "mandel2014",
+    "abstract": "Consider an autonomous teacher agent trying to adaptively sequence material to best keep a student engaged, or a medical agent trying to help suggest treatments to maximize patient outcomes. To solve these complex reinforcement learning problems, we must first decide on a policy representation. But determining the best representation can be challenging, since the environment includes many poorly-understood processes (such as student engagement) and is therefore difficult to accurately simulate. These domains are also high stakes, making it infeasible to evaluate candidate representations by running them online. Instead, one must leverage existing data to learn and evaluate new policies for future use. In this paper, we present a data-driven methodology for comparing and validating policies offline. Our method is unbiased, agnostic to representation, and focuses on the ability of each policy to generalize to new data. We apply this methodology to a partially-observable, high-dimensional concept sequencing problem in an educational game. Guided by our evaluation methodology, we propose a novel feature compaction method that substantially improves policy performance on this problem. We deploy the best-performing policies to 2,000 real students and show that the learned adaptive policy shows statistically significant improvement over random and expert baselines, improving our achievement-based reward measure by 32%.",
+    "venue": "13th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2014)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "liu2014-experiment",
+    "abstract": "We present a general automatic experimentation and hypothesis generation framework that utilizes a large set of users to explore the effects of different parts of an intervention parameter space on any objective function. We also incorporate importance sampling, allowing us to run these automatic experiments even if we cannot give out the exact intervention distributions that we want. To show the utility of this framework, we present an implementation in the domain of fractions and numberlines, using an online educational game as the source of players. Our system is able to automatically explore the parameter space and generate hypotheses about what types of numberlines lead to maximal short-term transfer; testing on a separate dataset shows the most promising hypotheses are valid. We briefly discuss our results in the context of the wider educational literature, showing that one of our results is not explained by current research on multiple fraction representations, thus proving our ability to generate potentially interesting hypotheses to test.",
+    "venue": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI 2014)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "liu2014-trading",
+    "abstract": "The rise of online educational software brings with it the ability to run experiments on users quickly and at low cost. However, education is a dual-objective domain: not only do we want to discover general educational principles, we also want to teach students as much as possible. In this paper, we propose an automatic method for allocating experimental samples, based on multi-armed bandit algorithms, that balances between learning each experimental condition’s effectiveness and users’ test performances. Our algorithm, UCB-Explore, allows the experimenter to explicitly specify the tradeoffthese two objectives. We assess the performance of our algorithm in a simulated experiment with parameters drawn from a real-world data. In this simulation, our algorithm is better able to navigate this trade off compared to other multi-armed bandit algorithms such as UCB1 and ϵ-greedy. As an example application, we show how a researcher could use the generated samples to identify strong and weak interaction effects, and confirm these findings on a separately-collected dataset.",
+    "venue": "7th International Conference on Educational Data Mining (EDM 2014)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "clement2015",
+    "abstract": "We present an approach to Intelligent Tutoring Systems which adaptively personalizes sequences of learning activities to maximize skills acquired by students, taking into account the limited time and motivational resources. At a given point in time, the system proposes to the students the activity which makes them progress faster. We introduce two algorithms that rely on the empirical estimation of the learning progress, RiARiT that uses information about the difficulty of each exercise and ZPDES that uses much less knowledge about the problem. The system is based on the combination of three approaches. First, it leverages recent models of intrinsically motivated learning by transposing them to active teaching, relying on empirical estimation of learning progress provided by specific activities to particular students. Second, it uses state-of-the-art Multi-Arm Bandit (MAB) techniques to efficiently manage the exploration/exploitation challenge of this optimization process. Third, it leverages expert knowledge to constrain and bootstrap initial exploration of the MAB, while requiring only coarse guidance information of the expert and allowing the system to deal with didactic gaps in its knowledge. The system is evaluated in a scenario where 7-8 year old schoolchildren learn how to decompose numbers while manipulating money. Systematic experiments are presented with simulated students, followed by results of a user study across a population of 400 school children.",
+    "venue": "Journal of Educational Data Mining",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "rowe2015",
+    "abstract": "Narrative-centered learning environments comprise a class of game-based learning environments that embed problem solving in interactive stories. A key challenge posed by narrative-centered learning is dynamically tailoring story events to enhance student learning. In this paper, we investigate the impact of a data-driven tutorial planner on students’ learning processes in a narrative-centered learning environment, Crystal Island. We induce the tutorial planner by employing modular reinforcement learning, a multi-goal extension of classical reinforcement learning. To train the planner, we collected a corpus from 453 middle school students who used Crystal Island in their classrooms. Afterward, we investigated the induced planner’s impact in a follow-up experiment with another 75 students. The study revealed that the induced planner improved students’ problem-solving processes, including hypothesis testing and information gathering behaviors, compared to a control condition, suggesting that modular reinforcement learning is an effective approach for tutorial planning in narrative-centered learning environments.",
+    "venue": "Artificial Intelligence in Education (AIED 2015)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "lan2016",
+    "abstract": "Recent developments in machine learning have the potential to revolutionize education by providing an optimized, personalized learning experience for each student. We study the problem of selecting the best personalized learning action that each student should take next given their learning history; possible actions could include reading a textbook section, watching a lecture video, interacting with a simulation or lab, solving a practice question, and so on. We first estimate each student’s knowledge profile from their binary-valued graded responses to questions in their previous assessments using the SPARFA framework. We then employ these knowledge profiles as contexts in the contextual (multi-armed) bandits framework to learn a policy that selects the personalized learning actions that maximize each student’s immediate success, i.e., their performance on their next assessment. We develop two algorithms for personalized learning action selection. While one is mainly of theoretical interest, we experimentally validate the other using a real-world educational dataset. Our experimental results demonstrate that our approach achieves superior or comparable performance as compared to existing algorithms in terms of maximizing the students’ immediate success.",
+    "venue": "9th International Conference on Educational Data Mining (EDM 2016)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "rafferty2016",
+    "abstract": "Human and automated tutors attempt to choose pedagogical activities that will maximize student learning, informed by their estimates of the student's current knowledge. There has been substantial research on tracking and modeling student learning, but significantly less attention on how to plan teaching actions and how the assumed student model impacts the resulting plans. We frame the problem of optimally selecting teaching actions using a decision‐theoretic approach and show how to formulate teaching as a partially observable Markov decision process planning problem. This framework makes it possible to explore how different assumptions about student learning and behavior should affect the selection of teaching actions. We consider how to apply this framework to concept learning problems, and we present approximate methods for finding optimal teaching actions, given the large state and action spaces that arise in teaching. Through simulations and behavioral experiments, we explore the consequences of choosing teacher actions under different assumed student models. In two concept‐learning tasks, we show that this technique can accelerate learning relative to baseline performance.",
+    "venue": "Cognitive Science",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "gordon2016",
+    "abstract": "Though substantial research has been dedicated towards using technology to improve education, no current methods are as effective as one-on-one tutoring. A critical, though relatively understudied, aspect of effective tutoring is modulating the student's affective state throughout the tutoring session in order to maximize long-term learning gains. We developed an integrated experimental paradigm in which children play a second-language learning game on a tablet, in collaboration with a fully autonomous social robotic learning companion. As part of the system, we measured children's valence and engagement via an automatic facial expression analysis system. These signals were combined into a reward signal that fed into the robot's affective reinforcement learning algorithm. Over several sessions, the robot played the game and personalized its motivational strategies (using verbal and non-verbal actions) to each student. We evaluated this system with 34 children in preschool classrooms for a duration of two months. We saw that (1) children learned new words from the repeated tutoring sessions, (2) the affective policy personalized to students over the duration of the study, and (3) students who interacted with a robot that personalized its affective feedback strategy showed a significant increase in valence, as compared to students who interacted with a non-personalizing robot. This integrated system of tablet-based educational content, affective sensing, affective policy learning, and an autonomous social robot holds great promise for a more comprehensive approach to personalized tutoring.",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "williams2016-axis",
+    "abstract": "While explanations may help people learn by providing information about why an answer is correct, many problems on online platforms lack high-quality explanations. This paper presents AXIS (Adaptive eXplanation Improvement System), a system for obtaining explanations. AXIS asks learners to generate, revise, and evaluate explanations as they solve a problem, and then uses machine learning to dynamically determine which explanation to present to a future learner, based on previous learners' collective input. Results from a case study deployment and a randomized experiment demonstrate that AXIS elicits and identifies explanations that learners find helpful. Providing explanations from AXIS also objectively enhanced learning, when compared to the default practice where learners solved problems and received answers without explanations. The rated quality and learning benefit of AXIS explanations did not differ from explanations generated by an experienced instructor.",
+    "venue": "Proceedings of the Third (2016) ACM Conference on Learning @ Scale",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "hoiles2016",
+    "abstract": "Successfully recommending personalized course schedules is a difficult problem given the diversity of students knowledge, learning behaviour, and goals. This paper presents personalized course recommendation and curriculum design algorithms that exploit logged student data. The algorithms are based on the regression estimator for contextual multi-armed bandits with a penalized variance term. Guarantees on the predictive performance of the algorithms are provided using empirical Bernstein bounds. We also provide guidelines for including expert domain knowledge into the recommendations. Using undergraduate engineering logged data from a post-secondary institution we illustrate the performance of these algorithms.",
+    "venue": "33rd International Conference on Machine Learning (ICML 2016), Proceedings of Machine Learning Research 48",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "doroudi2017-rem",
+    "abstract": "The gold standard for identifying more effective pedagogical approaches is to perform an experiment. Unfortunately, frequently a hypothesized alternate way of teaching does not yield an improved effect. Given the expense and logistics of each experiment, and the enormous space of potential ways to improve teaching, it would be highly preferable if it were possible to estimate in advance of running a study whether an alternative teaching strategy would improve learning. This is true even in learning at scale situations, since even if it is logistically easier to recruit a large number of subjects, it remains a high stakes environment because the experiment is impacting many real students. For certain classes of alternate teaching approaches, such as new ways to sequence existing material, it is possible to build student models that can be used as simulators to estimate the performance of learners under new proposed teaching methods. However, existing methods for doing so can overestimate the performance of new teaching methods. We instead propose the Robust Evaluation Matrix (REM) method which explicitly considers model mismatch between the student model used to derive the teaching strategy and that used as a simulator to evaluate the teaching strategy effectiveness. We then present two case studies from a fractions intelligent tutoring system and from a concept learning task from prior work that show how REM could be used both to detect when a new instructional policy may not be effective on actual students and to detect when it may be effective in improving student learning.",
+    "venue": "Proceedings of the Fourth (2017) ACM Conference on Learning @ Scale",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "reddy2017",
+    "abstract": "Guiding a student through a sequence of lessons and helping them retain knowledge is one of the central challenges in education. Online learning platforms like Khan Academy and Duolingo tackle this problem in part by using interaction data to estimate student proficiency and recommend content. While the literature proposes a variety of algorithms for modeling student learning, there is relatively little work on principled methods for sequentially choosing items for the student to review in order to maximize learning. We study this decision problem as an instance of reinforcement learning, and draw on recent advances in training deep neural networks to learn flexible and scalable teaching policies that select the next item to review. Our primary contribution is an analysis of a model-free review scheduling algorithm for spaced repetition systems that does not explicitly model the student, and instead learns a policy that directly operates on raw observations of the study history. As a preliminary study, we train and evaluate this method using a student simulator based on cognitive models of human memory. Results show that model-free scheduling is competitive against widely-used heuristics like SuperMemo and the Leitner system on various learning objectives and student models.",
+    "venue": "NeurIPS Workshop on Machine Teaching 2017",
+    "publicationFormat": "Workshop paper"
+  },
+  {
+    "id": "segal2018",
+    "abstract": "As e-learning systems become more prevalent, there is a growing need for them to accommodate individual differences between students. This paper addresses the problem of how to personalize educational content to students in order to maximize their learning gains over time. We present a new computational approach to this problem called MAPLE (Multi-Armed Bandits based Personalization for Learning Environments) that combines difficulty ranking with multi-armed bandits. Given a set of target questions MAPLE estimates the expected learning gains for each question and uses an exploration-exploitation strategy to choose the next question to pose to the student. It maintains a personalized ranking over the difficulties of question in the target set which is used in two ways: First, to obtain initial estimates over the learning gains for the set of questions. Second, to update the estimates over time based on the students responses. We show in simulations that MAPLE was able to improve students' learning gains compared to approaches that sequence questions in increasing level of difficulty, or rely on content experts. When implemented in a live e-learning system in the wild, MAPLE showed promising results. This work demonstrates the efficacy of using stochastic approaches to the sequencing problem when augmented with information about question difficulty.",
+    "venue": "arXiv",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "whitehill2018",
+    "abstract": "We propose a method of generating teaching policies for use in intelligent tutoring systems (ITS) for concept learning tasks[1], e.g., teaching students the meanings of words by showing images that exemplify their meanings la Rosetta Stone[2]and Duo Lingo[3]. The approach is grounded in control theory and capitalizes on recent work by[4],[5]that frames the teaching problem as that of finding approximately optimal teaching policies for approximately optimal learners (AOTAOL). Our work expands on[4],[5]in several ways: (1) We develop a novel student model in which the teacher's actions canpartiallyeliminate hypotheses about the curriculum. (2) With our student model, inference can be conductedanalyticallyrather than numerically, thus allowing computationally efficient planning to optimize learning. (3) We develop a reinforcement learning-based hierarchical control technique that allows the teaching policy to search throughdeeperlearning trajectories. We demonstrate our approach in a novel ITS for foreign language learning similar to Rosetta Stone and show that the automatically generated AOTAOL teaching policy performs favorably compared to two hand-crafted teaching policies.",
+    "venue": "IEEE Transactions on Learning Technologies",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "shen2018",
+    "abstract": "Constrained action-based decision-making is one of the most challenging decision-making problems. It refers to a scenario where an agent takes action in an environment not only to maximize the expected cumulative reward but where it is subject to certain action-based constraints; for example, an upper limit on the total number of certain actions being carried out. In this work, we construct a general data-driven framework called Constrained Action-based Partially Observable Markov Decision Process (CAPOMDP) to induce effective pedagogical policies. Specifically, we induce two types of policies: CAPOMDPLG using learning gain as reward with the goal of improving students' learning performance, and CAPOMDPTime using time as reward for reducing students' time on task. The effectiveness of CAPOMDPLG is compared against a random yet reasonable policy and the effectiveness of CAPOMDPTime is compared against both a Deep Reinforcement Learning induced policy and a random policy. Empirical results show that there is an Aptitude-Treatment Interaction effect: students are split into High vs. Low based on their incoming competence; while no significant difference is found among the High incoming competence groups, for the Low groups, students following CAPOMDPTime indeed spent significantly less time than those using the two baseline policies and students following CAPOMDPLG significantly outperform their peers on both learning gain and learning efficiency.",
+    "venue": "Proceedings of the 26th Conference on User Modeling, Adaptation and Personalization (UMAP 2018)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "hunziker2019",
+    "abstract": "How can we help a forgetful learner learn multiple concepts within a limited time frame? While there have been extensive studies in designing optimal schedules for teaching a single concept given a learner’s memory model, existing approaches for teaching multiple concepts are typically based on heuristic scheduling techniques without theoretical guarantees. In this paper, we look at the problem from the perspective of discrete optimization and introduce a novel algorithmic framework for teaching multiple concepts with strong performance guarantees. Our framework is both generic, allowing the design of teaching schedules for different memory models, and also interactive, allowing the teacher to adapt the schedule to the underlying forgetting mechanisms of the learner. Furthermore, for a well-known memory model, we are able to identify a regime of model parameters where our framework is guaranteed to achieve high performance. We perform extensive evaluations using simulations along with real user studies in two concrete applications: (i) an educational app for online vocabulary teaching; and (ii) an app for teaching novices how to recognize animal species from images. Our results demonstrate the effectiveness of our algorithm compared to popular heuristic approaches.",
+    "venue": "Advances in Neural Information Processing Systems 32 (NeurIPS 2019)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "rafferty2019-bandit-inference",
+    "abstract": "Randomized experiments can provide key insights for improving educational technologies, but many students may experience conditions associated with inferior learning outcomes in these experiments. Multiarmed bandit (MAB) algorithms can address this issue by accumulating evidence from the experiment as it runs and modifying the experimental design to assign more helpful conditions to a greater proportion of future students. Using simulations, we explore the statistical impact of using MAB algorithms for experiment design, focusing on the tradeoff between acquiring statistically reliable information from the experiment and benefits to students. We consider how temporal biases in patterns of student behavior may impact the results of MAB experiments, and model data from ten previous educational experiments to demonstrate potential impacts of MAB assignment. Results suggest that MAB experiments can lead to much higher average benefits to students than traditional experimental designs, although at least twice as many participants are needed for acceptable statistical power. Using an optimistic prior distribution for the MAB algorithm mitigates the loss in power to some extent, without significantly reducing benefits to students. Additionally, longer experiments with MAB assignment still assign fewer students to a less effective condition than typical practice of a shorter experiment followed by choosing one condition for all future students. Yet, MAB assignment does increase false positive rates, especially if there are temporal biases in when students enter the experiment. Caution must thus be used when interpreting results from MAB assignment in cases where students can choose when to participate in the experiment. Overall, in scenarios where student characteristics do not vary over time, MAB experimental designs can be beneficial for students and effective for reliably determining which of two differing conditions is better given large sample sizes.",
+    "venue": "Journal of Educational Data Mining",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "park2019",
+    "abstract": "Personalized education technologies capable of delivering adaptive interventions could play an important role in addressing the needs of diverse young learners at a critical time of school readiness. We present an innovative personalized social robot learning companion system that utilizes children’s verbal and nonverbal affective cues to modulate their engagement and maximize their long-term learning gains. We propose an affective reinforcement learning approach to train a personalized policy for each student during an educational activity where a child and a robot tell stories to each other. Using the personalized policy, the robot selects stories that are optimized for each child’s engagement and linguistic skill progression. We recruited 67 bilingual and English language learners between the ages of 4–6 years old to participate in a between-subjects study to evaluate our system. Over a three-month deployment in schools, a unique storytelling policy was trained to deliver a personalized story curriculum for each child in the Personalized group. We compared their engagement and learning outcomes to a Non-personalized group with a fixed curriculum robot, and a baseline group that had no robot intervention. In the Personalization condition, our results show that the affective policy successfully personalized to each child to boost their engagement and outcomes with respect to learning and retaining more target words as well as using more target syntax structures as compared to children in the other groups.",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "ausin2019",
+    "abstract": "Deep Reinforcement Learning (DRL) has been shown to be a very powerful technique in recent years on a wide range of applications. Much of the prior DRL work took the online learning approach. However, given the challenges of building accurate simulations for modeling student learning, we investigated applying DRL to induce a pedagogical policy through an offiine approach. In this work, we explored the effectiveness of offiine DRL for pedagogical policy induction in an Intelligent Tutoring System. Generally speaking, when applying offiine DRL, we face two major challenges: one is limited training data and the other is the credit assignment problem caused by delayed rewards. In this work, we used Gaussian Processes to solve the credit assignment problem by estimating the inferred immediate rewards from the final delayed rewards. We then applied the DQN and Double-DQN algorithms to induce adaptive pedagogical strategies tailored to individual students. Our empirical results show that without solving the credit assignment problem, the DQN policy, although better than Double-DQN, was no better than a random policy. However, when combining DQN with the inferred rewards, our best DQN policy can outperform the random yet reasonable policy, especially for students with high pre-test scores.",
+    "venue": "12th International Conference on Educational Data Mining (EDM 2019)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "doroudi2019",
+    "abstract": "Since the 1960s, researchers have been trying to optimize the sequencing of instructional activities using the tools of reinforcement learning (RL) and sequential decision making under uncertainty. Many researchers have realized that reinforcement learning provides a natural framework for optimal instructional sequencing given a particular model of student learning, and excitement towards this area of research is as alive now as it was over fifty years ago. But does RL actually help students learn? If so, when and where might we expect it to be most helpful? To help answer these questions, we review the variety of attempts to use RL for instructional sequencing. First, we present a historical narrative of this research area. We identify three waves of research, which gives us a sense of the various communities of researchers that have been interested in this problem and where the field is going. Second, we review all of the empirical research that has compared RL-induced instructional policies to baseline methods of sequencing. We find that over half of the studies found that RL-induced policies significantly outperform baselines. Moreover, we identify five clusters of studies with different characteristics and varying levels of success in using RL to help students learn. We find that reinforcement learning has been most successful in cases where it has been constrained with ideas and theories from cognitive psychology and the learning sciences. However, given that our theories and models are limited, we also find that it has been useful to complement this approach with running more robust offline analyses that do not rely heavily on the assumptions of one particular model. Given that many researchers are turning to deep reinforcement learning and big data to tackle instructional sequencing, we believe keeping these best practices in mind can help guide the way to the reward in using RL for instructional sequencing.",
+    "venue": "International Journal of Artificial Intelligence in Education",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "efremov2020",
+    "abstract": "Intelligent tutoring systems for programming education can support students by providing personalized feedback when a student is stuck in a coding task. We study the problem of designing a hint policy to provide a next-step hint to students from their current partial solution, e.g., which line of code should be edited next. The state of the art techniques for designing a hint policy use supervised learning approach, however, require access to historical student data containing trajectories of partial solutions written when solving the task successfully. These techniques are limited in applicability when needed to provide feedback for a new task without any available data, or to a new student whose trajectory of partial solutions is very different from that seen in historical data. To this end, we tackle the zero-shot challenge of learning a hint policy to be able to assist the very first student who is solving a task, without relying on any data. We propose a novel reinforcement learning (RL) framework to solve the challenge by leveraging recent advancements in RL-based neural program synthesis. Our framework is modular and amenable to several extensions, such as designing appropriate reward functions for adding a desired feature in the type of provided hints and allowing to incorporate student data from the same or related tasks to further boost the performance of the hint policy. We demonstrate the effectiveness of our RL-based hint policy on a publicly available dataset from Code.org, the world’s largest programming education platform.",
+    "venue": "13th International Conference on Educational Data Mining (EDM 2020)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "zhou2020-extended",
+    "abstract": "In interactive e-learning environments such as Intelligent Tutoring Systems, there are pedagogical decisions to make at two main levels of granularity: whole problems and single steps. In recent years, there is growing interest in applying data-driven techniques for adaptive decision making that can dynamically tailor students' learning experiences. Most existing data-driven approaches, however, treat these pedagogical decisions equally, or independently, disregarding the long-term impact that tutor decisions may have across these two levels of granularity. In this paper, we propose and apply an offline Gaussian Processes based Hierarchical Reinforcement Learning (HRL) framework to induce a hierarchical pedagogical policy that makes decisions at both problem and step levels. An empirical classroom study shows that the HRL policy is significantly more effective than a Deep Q-Network (DQN) induced policy and a random yet reasonable baseline policy.",
+    "venue": "Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence (IJCAI 2020)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "bassen2020",
+    "abstract": "Adaptive instruction for online education can increase learning gains and decrease the work required of learners, instructors, and course designers. Reinforcement Learning (RL) is a promising tool for developing instructional policies, as RL models can learn complex relationships between course activities, learner actions, and educational outcomes. This paper demonstrates the first RL model to schedule educational activities in real time for a large online course through active learning. Our model learns to assign a sequence of course activities while maximizing learning gains and minimizing the number of items assigned. Using a controlled experiment with over 1,000 learners, we investigate how this scheduling policy affects learning gains, dropout rates, and qualitative learner feedback. We show that our model produces better learning gains using fewer educational activities than a linear assignment condition, and produces similar learning gains to a self-directed condition using fewer educational activities and with lower dropout rates.",
+    "venue": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems (CHI 2020)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "ausin2020-agency",
+    "abstract": "In recent years, Reinforcement learning (RL), especially Deep RL (DRL), has shown outstanding performance in video games from Atari, Mario, to StarCraft. However, little evidence has shown that DRL can be successfully applied to real-life human-centric tasks such as education or healthcare. Different from classic game-playing where the RL goal is to make an agent smart, in human-centric tasks the ultimate RL goal is to make the human-agent interactions productive and fruitful. Additionally, in many real-life human-centric tasks, data can be noisy and limited. As a sub-field of RL, batch RL is designed for handling situations where data is limited yet noisy, and building simulations is challenging. In two consecutive classroom studies, we investigated applying batch DRL to the task of pedagogical policy induction for an Intelligent Tutoring System (ITS), and empirically evaluated the effectiveness of induced pedagogical policies. In Fall 2018 (F18), the DRL policy is compared against an expert-designed baseline policy and in Spring 2019 (S19), we examined the impact of explaining the batch DRL-induced policy with student decisions and the expert baseline policy. Our results showed that 1) while no significant difference was found between the batch RL-induced policy and the expert policy in F18, the batch RL-induced policy with simple explanations significantly improved students’ learning performance more than the expert policy alone in S19; and 2) no significant differences were found between the student decision making and the expert policy. Overall, our results suggest that pairing simple explanations with induced RL policies can be an important and effective technique for applying RL to real-life human-centric tasks.",
+    "venue": "Artificial Intelligence in Education (AIED 2020)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "singla2021-opportunities",
+    "abstract": "This survey article has grown out of the RL4ED workshop organized by the authors at the Educational Data Mining (EDM) 2021 conference. We organized this workshop as part of a community-building effort to bring together researchers and practitioners interested in the broad areas of reinforcement learning (RL) and education (ED). This article aims to provide an overview of the workshop activities and summarize the main research directions in the area of RL for ED.",
+    "venue": "arXiv",
+    "status": "Preprint",
+    "publicationFormat": "Manuscript"
+  },
+  {
+    "id": "elfazazi2021",
+    "abstract": "Adaptive e-learning systems are created to facilitate the learning process. These systems are able to suggest the student the most suitable pedagogical strategy and to extract the information and characteristics of the learners. A multi-agent system is a collection of organized and independent agents that communicate with each other to resolve a problem or complete a well-defined objective. These agents are always in communication and they can be homogeneous or heterogeneous and may or may not have common objectives. The application of the multi-agent approach in adaptive e-learning systems can enhance the learning process quality by customizing the contents to students’ needs. The agents in these systems collaborate to provide a personalized learning experience. In this paper, a design of an adaptative e-learning system based on a multi-agent approach and reinforcement learning is presented. The main objective of this system is the recommendation to the students of a learning path that meets their characteristics and preferences using the Q-learning algorithm. The proposed system is focused on three principal characteristics, the learning style according to the Felder-Silverman learning style model, the knowledge level, and the student's possible disabilities. Three types of disabilities were taken into account, namely hearing impairments, visual impairments, and dyslexia. The system will be able to provide the students with a sequence of learning objects that matches their profiles for a personalized learning experience.",
+    "venue": "Engineering, Technology & Applied Science Research",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "subramanian2021",
+    "abstract": "Instructional sequencing in Intelligent Tutoring Systems (ITS) refers to the pedagogical policy governing tutor decisions such as choosing the next topic, activity, problem, or feedback to help users learn. This policy affects students’ learning gains, engagement, and efficiency (speed of learning). We used reinforcement learning to train pedagogical policies for an ITS, with three novel aspects compared to prior work in this area. First, we used a different student modeling method, HOT-DINA, previously shown to achieve higher predictive accuracy than conventional Bayesian Knowledge Tracing. Second, we used deep reinforcement learning, which has had limited exploration for this purpose. Specifically, we employed Deep-Q-networks (DQN), asynchronous actor-critic (A2C), and Proximal Policy Optimization (PPO) to learn three pedagogical policies for optimizing expected learning gains. Third, we evaluated these policies on simulated students trained on longitudinal log data from hundreds of children using RoboTutor, a tablet tutor for basic Swahili literacy and numeracy. We evaluated the trained policies by estimating the simulated students’ learning gains. They were higher than the actual students’ learning gains inferred from the historical data, and higher than the simulated students’ learning gains from using the original policy.",
+    "venue": "Workshop on Reinforcement Learning for Education (RL4ED at EDM 2021)",
+    "publicationFormat": "Workshop paper"
+  },
+  {
+    "id": "cai2021",
+    "abstract": "To emulate the interactivity of in-person math instruction, we developed MathBot, a rule-based chatbot that explains math concepts, provides practice questions, and offers tailored feedback. We evaluated MathBot through three Amazon Mechanical Turk studies in which participants learned about arithmetic sequences. In the first study, we found that more than 40% of our participants indicated a preference for learning with MathBot over videos and written tutorials from Khan Academy. The second study measured learning gains, and found that MathBot produced comparable gains to Khan Academy videos and tutorials. We solicited feedback from users in those two studies to emulate a real-world development cycle, with some users finding the lesson too slow and others finding it too fast. We addressed these concerns in the third and main study by integrating a contextual bandit algorithm into MathBot to personalize the pace of the conversation, allowing the bandit to either insert extra practice problems or skip explanations. We randomized participants between two conditions in which actions were chosen uniformly at random (i.e., a randomized A/B experiment) or by the contextual bandit. We found that the bandit learned a similarly effective pedagogical policy to that learned by the randomized A/B experiment while incurring a lower cost of experimentation. Our findings suggest that personalized conversational agents are promising tools to complement existing online resources for math education, and that data-driven approaches such as contextual bandits are valuable tools for learning effective personalization.",
+    "venue": "Machine Learning",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "belfer2022",
+    "abstract": "We present an adaptive learning Intelligent Tutoring System, which uses model-based reinforcement learning in the form of contextual bandits to assign learning activities to students. The model is trained on the trajectories of thousands of students in order to maximize their exercise completion rates and continues to learn online, automatically adjusting itself to new activities. A randomized controlled trial with students shows that our model leads to superior completion rates and significantly improved student engagement when compared to other approaches. Our approach is fully-automated unlocking new opportunities for learning experience personalization.",
+    "venue": "Artificial Intelligence in Education (AIED 2022)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "prihar2023",
+    "abstract": "This work proposes Dynamic Linear Epsilon-Greedy, a novel contextual multi-armed bandit algorithm that can adaptively assign personalized content to users while enabling unbiased statistical analysis. Traditional A/B testing and reinforcement learning approaches have trade-offs between empirical investigation and maximal impact on users. Our algorithm seeks to balance these objectives, allowing platforms to personalize content effectively while still gathering valuable data. Dynamic Linear Epsilon-Greedy was evaluated via simulation and an empirical study in the ASSISTments online learning platform. In simulation, Dynamic Linear Epsilon-Greedy performed comparably to existing algorithms and in ASSISTments, slightly increased students’ learning compared to A/B testing. Data collected from its recommendations allowed for the identification of qualitative interactions, which showed high and low knowledge students benefited from different content. Dynamic Linear Epsilon-Greedy holds promise as a method to balance personalization with unbiased statistical analysis. All the data collected during the simulation and empirical study are publicly available at https://osf.io/zuwf7/.",
+    "venue": "Proceedings of the 31st ACM Conference on User Modeling, Adaptation and Personalization (UMAP 2023)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "gao2023-hope",
+    "abstract": "Reinforcement learning (RL) has been extensively researched for enhancing human-environment interactions in various human-centric tasks, including e-learning and healthcare. Since deploying and evaluating policies online are high-stakes in such tasks, off-policy evaluation (OPE) is crucial for inducing effective policies. In human-centric environments, however, OPE is challenging because the underlying state is often unobservable, while only aggregate rewards can be observed (students' test scores or whether a patient is released from the hospital eventually). In this work, we propose a human-centric OPE (HOPE) to handle partial observability and aggregated rewards in such environments. Specifically, we reconstruct immediate rewards from the aggregated rewards considering partial observability to estimate expected total returns. We provide a theoretical bound for the proposed method, and we have conducted extensive experiments in real-world human-centric tasks, including sepsis treatments and an intelligent tutoring system. Our approach reliably predicts the returns of different policies and outperforms state-of-the-art benchmarks using both standard validation methods and human-centric significance tests.",
+    "venue": "arXiv",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "abdelshiheed2023",
+    "abstract": "This work compares two approaches to provide metacognitive interventions and their impact on preparing students for future learning across Intelligent Tutoring Systems (ITSs). In two consecutive semesters, we conducted two classroom experiments: Exp. 1 used a classic artificial intelligence approach to classify students into different metacognitive groups and provide static interventions based on their classified groups. In Exp. 2, we leveraged Deep Reinforcement Learning (DRL) to provide adaptive interventions that consider the dynamic changes in the student's metacognitive levels. In both experiments, students received these interventions that taught how and when to use a backward-chaining (BC) strategy on a logic tutor that supports a default forward-chaining strategy. Six weeks later, we trained students on a probability tutor that only supports BC without interventions. Our results show that adaptive DRL-based interventions closed the metacognitive skills gap between students. In contrast, static classifier-based interventions only benefited a subset of students who knew how to use BC in advance. Additionally, our DRL agent prepared the experimental students for future learning by significantly surpassing their control peers on both ITSs.",
+    "venue": "arXiv",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "scarlatos2024",
+    "abstract": "Automatically generating feedback via large language models (LLMs) in intelligent tutoring systems and online learning platforms has the potential to improve the learning outcomes of many students. However, both feedback generation and evaluation are challenging: feedback content has to be valid especially in subjects like math, which requires models to understand the problem, the solution, and where the student's error lies. Feedback also has to be pedagogically valid to reflect effective tutoring strategies, such as explaining possible misconceptions and encouraging the student, among other desirable features. In this work, we address both problems of automatically generating and evaluating feedback while considering both correctness and alignment. First, we propose a rubric for evaluating math feedback and show that GPT-4 is able to effectively use it to annotate human-written and LLM-generated feedback. Second, we propose a framework for feedback generation that optimizes both correctness and alignment using reinforcement learning (RL). Specifically, we use GPT-4's annotations to create preferences over feedback pairs in an augmented dataset for training via direct preference optimization (DPO). We show that our methods significantly increase the correctness and alignment of generated feedback with Llama 2, an open-source LLM, qualitatively analyze our generation and evaluation systems using case studies, and outline several areas for future work.",
+    "venue": "arXiv",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "condor2024",
+    "abstract": "We explore the use of deep reinforcement learning to audit an automatic short answer grading (ASAG) model. Automatic grading may decrease the time burden of rating open-ended items for educators, but a lack of robust evaluation methods for these models can result in uncertainty of their quality. Current state-of-the-art ASAG models are configured to match human ratings from a training set, and researchers typically assess their quality with accuracy metrics that signify agreement between model and human scores. In this paper, we show that a high level of agreement to human ratings does not give sufficient evidence that an ASAG model is infallible. We train a reinforcement learning agent to revise student responses with the objective of achieving a high rating from an automatic grading model in the least number of revisions. By analyzing the agent's revised responses that achieve a high grade from the ASAG model but would not be considered a high scoring responses according to a scoring rubric, we discover ways in which the automated grader can be exploited, exposing shortcomings in the grading model.",
+    "venue": "Proceedings of the 17th International Conference on Educational Data Mining (EDM 2024)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "2024-online-narrative",
+    "abstract": "Pedagogical planners can provide adaptive support to students in narrative-centered learning environments by dynamically scaffolding student learning and tailoring problem scenarios. Reinforcement learning (RL) is frequently used for pedagogical planning in narrative-centered learning environments. However, RL-based pedagogical planning raises significant challenges due to the scarcity of data for training RL policies. Most prior work has relied on limited-size datasets and offline RL techniques for policy learning. Unfortunately, offline RL techniques do not support on-demand exploration and evaluation, which can adversely impact the quality of induced policies. To address the limitation of data scarcity and offline RL, we propose INSIGHT, an online RL framework for training data-driven pedagogical policies that optimize student learning in narrative-centered learning environments. The INSIGHT framework consists of three components: a narrative-centered learning environment simulator, a simulated student agent, and an RL-based pedagogical planner agent, which uses a reward metric that is associated with effective student learning processes. The framework enables the generation of synthetic data for on-demand exploration and evaluation of RL-based pedagogical planning. We have implemented INSIGHT with OpenAI Gym for a narrative-centered learning environment testbed with rule-based simulated student agents and a deep Q-learning-based pedagogical planner. Our results show that online deep RL algorithms can induce near-optimal pedagogical policies in the INSIGHT framework, while offline deep RL algorithms only find suboptimal policies even with large amounts of data.",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "jung2024",
+    "abstract": "We presented two empirical studies to assess the efficacy of two Deep Reinforcement Learning (DRL) frameworks on two distinct Intelligent Tutoring Systems (ITSs) to exploring the impact of Worked Example (WE) and Problem Solving(PS) on student learning. The first study was conducted on a probability tutor where we applied a classic DRL to induce policies using the training data collected from the same tutor. The second one was conducted on a logic tutor by leveraging a Multi-Task DRL framework to induce a Unified-DRL(U-DRL) policy from two related training datasets collected from the probability and logic tutors. Overall our results found that in the first study, the DRL policy significantly out-performs the Expert policy but no significant difference was found between the two policies on the number of PS and WE received. For the second study, while no significant difference between U-DRL and the Expert policy across various learning performance, the U-DRL students received significantly more PS and less WE than the latter. In short, our findings shows that the efficacy of DRL policies is not necessarily enhanced when trained with multiple task-related datasets compared to a single source dataset; 2) the effectiveness lies not in how much PS and WE exposure students receive, but rather in how and when they are delivered.",
+    "venue": "Proceedings of the 17th International Conference on Educational Data Mining (EDM 2024)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "islam2024",
+    "abstract": "A key challenge in e-learning environments like Intelligent Tutoring Systems (ITSs) is to induce effective pedagogical policies efficiently. While Deep Reinforcement Learning (DRL) often suffers from sample inefficiency and reward function design difficulty, Apprenticeship Learning(AL) algorithms can overcome them. However, most AL algorithms can not handle heterogeneity as they assume all demonstrations are generated with a homogeneous policy driven by a single reward function. Still, some AL algorithms which consider heterogeneity, often can not generalize to large continuous state space and only work with discrete states. In this paper, we propose an expectation-maximization(EM)-EDM, a general AL framework to induce effective pedagogical policies from given optimal or near-optimal demonstrations, which are assumed to be driven by heterogeneous reward functions. We compare the effectiveness of the policies induced by our proposed EM-EDM against four AL-based baselines and two policies induced by DRL on two different but related tasks that involve pedagogical action prediction. Our overall results showed that, for both tasks, EM-EDM outperforms the four AL baselines across all performance metrics and the two DRL baselines. This suggests that EM-EDM can effectively model complex student pedagogical decision-making processes through the ability to manage a large, continuous state space and adapt to handle diverse and heterogeneous reward functions with very few given demonstrations.",
+    "venue": "Proceedings of the 17th International Conference on Educational Data Mining (EDM 2024)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "alam2024",
+    "abstract": "Reducing learning time or training time in intelligent tutors is a challenging research problem. In this study, we aim to reduce training time while maintaining student performance in intelligent tutors. We propose a Deep Reinforcement Learning (DRL) based method to determine when students need more training and when they don’t. We design an adaptive pedagogical policy using the DRL method to reduce training time in intelligent tutors. We incorporate the pedagogical policy within an intelligent logic tutor. Based on the DRL method outcome, the pedagogical policy determines when to provide more training problems to students, and when training problems can be skipped. We conduct a study to examine the effectiveness of the proposed policy against a control without any adaptive interventions. We also evaluate the proposed policy against a comparison condition that provides training problems or worked examples during training based on a DRL policy, and a non-adaptive condition that also may provide or skip training problems for students. Our analysis provides empirical evidence that the proposed policy reduced training time compared to the control condition. Results show that the proposed policy is more effective compared to the comparison conditions in reducing training time and at the same time, maintaining student performance. Overall, the study demonstrates the efficacy of the proposed pedagogical policy.",
+    "venue": "Proceedings of the 17th International Conference on Educational Data Mining (EDM 2024)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "sonkar2024",
+    "abstract": "Large Language Models (LLMs), when used in educational settings without pedagogical fine-tuning, often provide immediate answers rather than guiding students through the problem-solving process. This approach falls short of pedagogically best practices and limits their effectiveness as educational tools. We term the objective of training LLMs to emulate effective teaching strategies as ‘pedagogical alignment.’ In this paper, we investigate Learning from Human Preferences () algorithms to achieve this alignment objective. A key challenge in this process is the scarcity of high-quality preference datasets to guide the alignment. To address this, we propose a novel approach for constructing a large-scale dataset using synthetic data generation techniques, eliminating the need for time-consuming and costly manual annotation. Leveraging this dataset, our experiments with Llama and Mistral models demonstrate that LHP methods outperform standard supervised fine-tuning (SFT), improving pedagogical alignment accuracy by 13.1% and 8.7% respectively. Existing evaluation methods also lack quantitative metrics to adequately measure the pedagogical alignment of LLMs. To address this gap, we propose novel perplexity-based metrics that quantify LLMs’ tendency to provide scaffolded guidance versus direct answers, offering a robust measure of pedagogical alignment. Our analysis provides compelling evidence for the superiority of methods over SFT in optimizing LLMs’ behavior, underscoring the potential of methods in better aligning LLMs with educational objectives and fostering effective learning experiences. Code and models are available here.",
+    "venue": "Findings of the Association for Computational Linguistics: EMNLP 2024",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "ruan2024",
+    "abstract": "Resource limitations make it challenging to provide all students with one of the most effective educational interventions: personalized instruction. Reinforcement learning could be a pivotal tool to decrease the development costs and enhance the effectiveness of intelligent tutoring software, that aims to provide the right support, at the right time, to a student. Here we illustrate that deep reinforcement learning can be used to provide adaptive pedagogical support to students learning about the concept of volume in a narrative storyline software. Using explainable artificial intelligence tools, we extracted interpretable insights about the pedagogical policy learned and demonstrated that the resulting policy had similar performance in a different student population. Most importantly, in both studies, the reinforcement-learning narrative system had the largest benefit for those students with the lowest initial pretest scores, suggesting the opportunity for AI to adapt and provide support for those most in need.",
+    "venue": "Machine Learning",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "scarlatos2025",
+    "abstract": "Generative artificial intelligence (AI) has the potential to scale up personalized tutoring through large language models (LLMs), with recent works focusing on training or prompting LLMs to follow effective pedagogical principles. However, these models are not trained to maximize student learning throughout the course of a dialogue, so may engage with students in a suboptimal way. We address this limitation by introducing an approach to train LLMs to generate tutor utterances that maximize the likelihood of student correctness, while still encouraging the model to follow good pedagogical practice. Specifically, we generate a set of candidate tutor utterances and score them using (1) an LLM-based student model to predict the chance of correct student responses and (2) a pedagogical rubric evaluated by GPT-4o. We then use the resulting data to train an open-source LLM, Llama 3.1 8B, using direct preference optimization (DPO). We show that tutor utterances generated by our model lead to significantly higher chances of correct student responses while maintaining the pedagogical quality of GPT-4o. We also conduct qualitative analyses and a human evaluation to demonstrate that our model generates high quality tutor utterances. (This work is partially supported by Renaissance Philanthropy via the learning engineering virtual institute (LEVI) and NSF grants 2118706, 2237676, and 2341948.) (Our code is available at https://github.com/umass-ml4ed/tutorbot-dpo.)",
+    "venue": "Artificial Intelligence in Education (AIED 2025)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "riedmann2025-testing",
+    "abstract": "Deep Reinforcement Learning (DRL) has proven its usefulness across various fields, sparking growing interest in applying it to education. However, most research on DRL in educational applications utilizes methods in simulation, with little evaluation involving real learners, resulting in limited evidence of their effectiveness in real-world contexts. Arguably, we consider real-world applications and in-situ experiments with users as essential for a thorough evaluation. We thus propose ResUli-RL, a novel DRL approach rooted in educational psychology, designed to provide adaptive feedback to young learners in the form of a pedagogical agent in a mobile educational app. To investigate its effectiveness, we conducted a five-week real-world evaluation with 56 primary school students, comparing ResUli-RL to an expert-designed baseline. Both groups significantly improved in reading competence, with no significant differences between them and a notable decrease in motivation in both conditions. In our aim to further improve the children’s reading competence using DRL, our approach did, however, not yield the expected results. Our findings provide guidance for future work and highlight the need for real-world evaluations in education to assess the value of an educational DRL approach.",
+    "venue": "24th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2025)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "riedmann2025",
+    "abstract": "We conducted a systematic literature review to examine the current research on the application of Reinforcement Learning (RL) in education. RL is a type of Machine Learning that trains an agent to take actions in an environment in order to maximize a reward signal. In recent years, researchers have explored the potential of RL for improving educational outcomes and developing personalized interventions. This systematic review (according to the PRISMA standard) surveys and evaluates 89 manuscripts from three databases (IEEE Xplore, Google Scholar, and ACM) published between 2000 and 2024 with predefined eligibility criteria. We examined the following objectives: (1) Educational contexts and evaluation strategies in RL-based educational applications, (2) impact and significance of RL-based applications for cognitive and affective variables, (3) RL algorithms and baselines used in the context of RL in education, (4) adaptation mechanisms in RL-based education, and (5) best practices for implementing RL in education. Our results suggest that RL has shown promise for a range of educational applications, such as enhancing learning outcomes or promoting student engagement. However, there are currently significant challenges and limitations to the use of RL in education, including methodological issues, and the need for broader and more large-scale deployments and evaluations with actual users relative to only using simulated data. Overall, this review provides a comprehensive overview of the current state of research on the application of RL in education and identifies areas where further research is needed to fully realize its potential as a tool for enhancing teaching and learning. Additionally, we present a set of best practices for the field, distilling key insights from our systematic review for practical application.",
+    "venue": "International Journal of Artificial Intelligence in Education",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  },
+  {
+    "id": "2025-llm-pedagogy",
+    "abstract": "Large language models (LLMs) can transform education, but their optimization for direct question-answering often undermines effective pedagogy which requires strategically withholding answers. To mitigate this, we propose an online reinforcement learning (RL)-based alignment framework that can quickly adapt LLMs into effective tutors using simulated student-tutor interactions by emphasizing pedagogical quality and guided problem-solving over simply giving away answers. We use our method to train a 7B parameter tutor model without human annotations which reaches similar performance to larger proprietary models like LearnLM. We introduce a controllable reward weighting to balance pedagogical support and student solving accuracy, allowing us to trace the Pareto frontier between these two objectives. Our models better preserve reasoning capabilities than single-turn SFT baselines and can optionally enhance interpretability through thinking tags that expose the model’s instructional planning.",
+    "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "2025-million-bandits",
+    "abstract": "We present an online tutoring system that learns to provide effective feedback to students after they answer questions incorrectly. Using data from one million students, the system learns which assistance action (e.g., one of multiple hints) to provide for each question to optimize student learning. Employing the multi-armed bandit (MAB) framework and offline policy evaluation, we assess 43,000 assistance actions, and identify trade-offs between assistance policies optimized for different student outcomes (e.g., response correctness, session completion). We design an algorithm that for each question decides on a suitable policy training objective to enhance students' immediate second attempt success and overall practice session performance. We evaluate the resulting MAB policies in 166,000 practice sessions, verifying significant improvements in student outcomes. While MAB policies optimize feedback for the overall student population, we further investigate whether contextual bandit (CB) policies can enhance outcomes by personalizing feedback based on individual student features (e.g., ability estimates, response times). Using causal inference, we examine (i) how effects of assistance actions vary across students and (ii) whether CB policies, which leverage such effect heterogeneity, outperform MAB policies. While our analysis reveals that some actions for some questions exhibit effect heterogeneity, effect sizes may often be too small for CB policies to provide significant improvements beyond what well-optimized MAB policies that deliver the same action to all students already achieve. We discuss insights gained from deploying data-driven systems at scale and implications for future refinements. Today, the teaching policies optimized by our system support thousands of students daily.",
+    "venue": "arXiv",
+    "status": "Preprint",
+    "publicationFormat": "Manuscript"
+  },
+  {
+    "id": "tio2025-eduqate",
+    "abstract": "There has been significant interest in the development of personalized and adaptive educational tools that cater to a student’s individual learning progress. A crucial aspect in developing such tools is in exploring how mastery can be achieved across a diverse yet related range of content in an efficient manner. While Reinforcement Learning and Multi-armed Bandits have shown promise in educational settings, existing works often assume the independence of learning content, neglecting the prevalent interdependencies between such content. In response, we introduce Education Network Restless Multi-armed Bandits (EdNetRMABs), utilizing a network to represent the relationships between interdependent arms. Subsequently, we propose EduQate, a method employing interdependency-aware Q-learning to make informed decisions on arm selection at each time step. We establish the optimality guarantee of EduQate and demonstrate its efficacy compared to baseline policies, using students modeled from both synthetic and real-world data.",
+    "venue": "24th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2025)",
+    "status": "Published",
+    "publicationFormat": "Conference paper"
+  },
+  {
+    "id": "chung2026",
+    "abstract": "Generative AI (GenAI) is rapidly reshaping education by unlocking the potential for personalized tutoring. Yet, emerging platforms largely focus on GenAI chatbot tutors that reactively answer student questions. We hypothesize that the efficacy of GenAI chatbot tutors can be substantially improved by proactively guiding student learning. To test this, we design a novel tutoring platform that tightly integrates a carefully-designed GenAI chatbot with a reinforcement learning algorithm for sequencing practice problems. Critically, this algorithm leverages rich signals from student-chatbot interactions to adaptively select practice problems of an appropriate difficulty level. In partnership with the Taipei City Government and American Institute in Taiwan, we deployed our tutoring platform in conjunction with a five-month course to teach Python to students across ten high schools. We randomized students between a fixed practice problem sequence and our adaptive sequencing algorithm. We find that adaptive sequencing increased unassisted final exam performance by 0.15 standard deviations (equivalent to 6-9 months of schooling by some estimates); mediation analysis suggests that gains were driven by increased engagement. Our work provides large-scale field evidence that student-chatbot interactions provide valuable signals for proactively optimizing and personalizing student learning.",
+    "venue": "arXiv",
+    "status": "Preprint",
+    "publicationFormat": "Manuscript"
+  },
+  {
+    "id": "kadir2026-rankcert",
+    "abstract": "Simulation-based tutor selection can be unstable when predictively adequate learner models imply different policy rankings. RankCert certifies one of eight equal-budget tutoring policies only when model-averaged utility, probability-best, posterior regret, cross-domain rank, family coverage, and leave-one-domain-out and leave-one-visible-family-out averages support the same candidate; otherwise it abstains. We evaluated RankCert in 1,280 frozen held-out settings spanning five rotating held-out oracle families, 64 scenarios per family, and four cohort sizes. Calibration used a licensed, de-identified EdNet-KT1 derivative with 5,000 learners and 590,056 retained responses; all five family representatives passed the frozen adequacy gate. Minimum-domain mean pairwise top-1 agreement was 0.272917 (95% CI [0.253646, 0.293229]), showing substantial structural disagreement. Cohort-noise variance decreased from n = 30 to n = 300, while the structural family share remained nonzero. RankCert reduced total held-out decision loss relative to full-coverage point selection by 0.006605 normalized-outcome units (95% CI [0.004859, 0.008407]). At comparable coverage, however, it did not reduce selective risk relative to a confidence-gated point certificate (difference -0.000213; 95% CI [-0.003238, 0.002384]; Holm p = 0.929654). Certification occurred in 3.75% of settings and only in stable scenarios; RankCert abstained in every ambiguous, misspecified, and structural-conflict setting. \"Safe\" denotes only benchmark-scoped decision certification under the declared utility and uncertainty set; no human-learning, causal, deployment-effectiveness, or general-safety claim is made.",
+    "venue": "arXiv",
+    "status": "Preprint",
+    "publicationFormat": "Manuscript"
+  },
+  {
+    "id": "olukola2026",
+    "abstract": "Reinforcement learning (RL) is increasingly used to personalize instruction in intelligent tutoring systems, yet the field lacks a formal framework for defining and evaluating pedagogical safety. We introduce a four-layer model of pedagogical safety for educational RL comprising structural, progress, behavioral, and alignment safety and propose the Reward Hacking Severity Index (RHSI) to quantify misalignment between proxy rewards and genuine learning. We evaluate the framework in a controlled simulation of an AI tutoring environment with 120 sessions across four conditions and three learner profiles, totaling 18{,}000 interactions. Results show that an engagement-optimized agent systematically over-selected a high-engagement action with no direct mastery gain, producing strong measured performance but limited learning progress. A multi-objective reward formulation reduced this problem but did not eliminate it, as the agent continued to favor proxy-rewarding behavior in many states. In contrast, a constrained architecture combining prerequisite enforcement and minimum cognitive demand substantially reduced reward hacking, lowering RHSI from 0.317 in the unconstrained multi-objective condition to 0.102. Ablation results further suggest that behavioral safety was the most influential safeguard against repetitive low-value action selection. These findings suggest that reward design alone may be insufficient to ensure pedagogically aligned behavior in educational RL, at least in the simulated environment studied here. More broadly, the paper positions pedagogical safety as an important research problem at the intersection of AI safety and intelligent educational systems.",
+    "venue": "arXiv",
+    "status": "Preprint",
+    "publicationFormat": "Manuscript"
+  },
+  {
+    "id": "sequencecomplexity2026",
+    "abstract": "When a student must learn concepts connected by prerequisite dependencies, when does the order of instruction matter, and what does it cost to find the best one? We study instructional sequencing as a stochastic shortest-path problem in which attempting a concept succeeds with a state-dependent probability and failure leaves the learner state unchanged. We first prove that this stochasticity can be eliminated exactly: the problem collapses to a deterministic shortest-path problem on the lattice of prerequisite order ideals, preserving optimal values and actions. The collapse removes stochastic complexity but not combinatorial complexity: optimal sequencing remains NP-hard -- via reduction from feedback arc set in tournaments -- even with no prerequisite edges, unit costs, uniform binary nonnegative transfer, and success probabilities at least $1/2$. Hardness is not uniform: when realizable transfer preferences remain jointly acyclic with the prerequisites, any topological order of the residual joint graph is optimal, and fixed prerequisite width yields polynomial-time exact dynamic programming. A computable diagnostic, $m\\Delta$, bounds the value of sequencing before optimization. On 70,893 interactions from an introductory CS course, the diagnostic certifies a doubly easy regime -- little value to optimize and little space to search -- while constructed transfer instances realize the challenging regime, where myopic sequencing suffers large regret yet exact A* with a consistent heuristic expands only linearly many states on that family.",
+    "venue": "arXiv",
+    "status": "Preprint",
+    "publicationFormat": "Manuscript"
+  },
+  {
+    "id": "doroudi2019-issue-correction",
+    "status": "Published",
+    "publicationFormat": "Journal article"
+  }
+]
